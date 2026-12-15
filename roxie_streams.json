@@ -1,55 +1,55 @@
 {
-  "scraped_at": "2026-12-14T22:39:47+00:00",
+  "scraped_at": "2026-12-15T16:15:16+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
   ],
   "events": [
     {
-      "name": "WWE RAW (Double Header)",
-      "page": "https://roxiestreams.info/wwe-streams",
-      "start_time": "Dec 14, 2026 3:00 AM"
+      "name": "World Darts - Day 5",
+      "page": "https://roxiestreams.info/darts",
+      "start_time": "Dec 14, 2026 4:30 AM"
     },
     {
-      "name": "Laliga",
-      "page": "https://roxiestreams.info/soccer-streams-4",
+      "name": "Copa Del Rey",
+      "page": "https://roxiestreams.info/soccer",
+      "start_time": "Dec 14, 2026 10:00 AM"
+    },
+    {
+      "name": "Carabao Cup (Semi Finals)",
+      "page": "https://roxiestreams.info/soccer-streams-7",
       "start_time": "Dec 14, 2026 12:00 PM"
     },
     {
-      "name": "Premier League",
-      "page": "https://roxiestreams.info/soccer-streams-5",
-      "start_time": "Dec 14, 2026 12:00 PM"
+      "name": "NCAA Bowls",
+      "page": "https://roxiestreams.info/nfl",
+      "start_time": "Dec 15, 2026 2:30 PM"
     },
     {
-      "name": "WWE RAW (Double Header)",
+      "name": "WWE NXT",
       "page": "https://roxiestreams.info/wwe-streams",
       "start_time": "Dec 14, 2026 5:00 PM"
-    },
-    {
-      "name": "NFL (MNF)",
-      "page": "https://roxiestreams.info/nfl",
-      "start_time": "Dec 14, 2026 5:15 PM"
     }
   ],
   "events_by_sport": {
     "soccer": [
       {
-        "title": "Benfica vs Sporting Braga",
+        "title": "Al-Ahli vs Al Ittifaq",
         "sport": "soccer",
         "matchup": {
-          "home": "Benfica",
-          "away": "Sporting Braga"
+          "home": "Al-Ahli",
+          "away": "Al Ittifaq"
         },
         "page": "https://roxiestreams.info/soccer-streams-1",
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/beines.m3u8",
+            "url": "https://tedesco.shadow-ran.online/fs2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "tedesco",
-            "path": "beines.m3u8",
+            "path": "fs2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
@@ -58,44 +58,21 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Benfica vs Sporting Braga",
+            "event_title": "Al-Ahli vs Al Ittifaq",
             "matchup": {
-              "home": "Benfica",
-              "away": "Sporting Braga"
+              "home": "Al-Ahli",
+              "away": "Al Ittifaq"
             },
-            "display_name": "Benfica vs Sporting Braga - Stream 1"
+            "display_name": "Al-Ahli vs Al Ittifaq - Stream 1"
           },
           {
-            "label": "Stream 2 (EN)",
-            "url": "https://tedesco.shadow-ran.online/bein.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "bein.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Benfica vs Sporting Braga",
-            "matchup": {
-              "home": "Benfica",
-              "away": "Sporting Braga"
-            },
-            "display_name": "Benfica vs Sporting Braga - Stream 2 (EN)"
-          },
-          {
-            "label": "beines.m3u8",
-            "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+            "label": "fs2.m3u8",
+            "url": "https://daffodil.shadow-ran.online/fs2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "beines.m3u8",
+            "path": "fs2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
@@ -104,32 +81,32 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Benfica vs Sporting Braga",
+            "event_title": "Al-Ahli vs Al Ittifaq",
             "matchup": {
-              "home": "Benfica",
-              "away": "Sporting Braga"
+              "home": "Al-Ahli",
+              "away": "Al Ittifaq"
             },
-            "display_name": "Benfica vs Sporting Braga - beines.m3u8"
+            "display_name": "Al-Ahli vs Al Ittifaq - fs2.m3u8"
           }
         ]
       },
       {
-        "title": "Atalanta vs Genoa",
+        "title": "Zamora vs Real Betis",
         "sport": "soccer",
         "matchup": {
-          "home": "Atalanta",
-          "away": "Genoa"
+          "home": "Zamora",
+          "away": "Real Betis"
         },
         "page": "https://roxiestreams.info/soccer-streams-2",
         "streams": [
           {
-            "label": "Stream 2",
-            "url": "https://tedesco.shadow-ran.online/golazo.m3u8",
+            "label": "Stream 1",
+            "url": "https://tedesco.shadow-ran.online/prem1.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-2",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "tedesco",
-            "path": "golazo.m3u8",
+            "path": "prem1.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-2",
               "Origin": "https://roxiestreams.info",
@@ -138,44 +115,21 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Atalanta vs Genoa",
+            "event_title": "Zamora vs Real Betis",
             "matchup": {
-              "home": "Atalanta",
-              "away": "Genoa"
+              "home": "Zamora",
+              "away": "Real Betis"
             },
-            "display_name": "Atalanta vs Genoa - Stream 2"
+            "display_name": "Zamora vs Real Betis - Stream 1"
           },
           {
-            "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-2",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "beinhk.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-2",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Atalanta vs Genoa",
-            "matchup": {
-              "home": "Atalanta",
-              "away": "Genoa"
-            },
-            "display_name": "Atalanta vs Genoa - Stream 3"
-          },
-          {
-            "label": "golazo.m3u8",
-            "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
+            "label": "prem1.m3u8",
+            "url": "https://daffodil.shadow-ran.online/prem1.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-2",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "golazo.m3u8",
+            "path": "prem1.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-2",
               "Origin": "https://roxiestreams.info",
@@ -184,135 +138,249 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Atalanta vs Genoa",
+            "event_title": "Zamora vs Real Betis",
             "matchup": {
-              "home": "Atalanta",
-              "away": "Genoa"
+              "home": "Zamora",
+              "away": "Real Betis"
             },
-            "display_name": "Atalanta vs Genoa - golazo.m3u8"
+            "display_name": "Zamora vs Real Betis - prem1.m3u8"
           }
         ]
       },
       {
-        "title": "Espanyol vs Celta De Vigo",
+        "title": "Manchester City vs Bradford",
         "sport": "soccer",
         "matchup": {
-          "home": "Espanyol",
-          "away": "Celta De Vigo"
+          "home": "Manchester City",
+          "away": "Bradford"
         },
-        "page": "https://roxiestreams.info/soccer-streams-4",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/dep.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "dep.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Espanyol vs Celta De Vigo",
-            "matchup": {
-              "home": "Espanyol",
-              "away": "Celta De Vigo"
-            },
-            "display_name": "Espanyol vs Celta De Vigo - Stream 1"
-          },
-          {
-            "label": "dep.m3u8",
-            "url": "https://daffodil.shadow-ran.online/dep.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "dep.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Espanyol vs Celta De Vigo",
-            "matchup": {
-              "home": "Espanyol",
-              "away": "Celta De Vigo"
-            },
-            "display_name": "Espanyol vs Celta De Vigo - dep.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Hull City vs Tottenham Hotspur",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Hull City",
-          "away": "Tottenham Hotspur"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-5",
+        "page": "https://roxiestreams.info/soccer-streams-7",
         "streams": [
           {
             "label": "Stream 2",
             "url": "https://admin2.shadow-ran.online/main.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
             "path": "main.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Hull City vs Tottenham Hotspur",
+            "event_title": "Manchester City vs Bradford",
             "matchup": {
-              "home": "Hull City",
-              "away": "Tottenham Hotspur"
+              "home": "Manchester City",
+              "away": "Bradford"
             },
-            "display_name": "Hull City vs Tottenham Hotspur - Stream 2"
+            "display_name": "Manchester City vs Bradford - Stream 2"
           },
           {
             "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/usa.m3u8",
+            "url": "https://tedesco.shadow-ran.online/foot.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "usa.m3u8",
+            "subdomain": "tedesco",
+            "path": "foot.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Hull City vs Tottenham Hotspur",
+            "event_title": "Manchester City vs Bradford",
             "matchup": {
-              "home": "Hull City",
-              "away": "Tottenham Hotspur"
+              "home": "Manchester City",
+              "away": "Bradford"
             },
-            "display_name": "Hull City vs Tottenham Hotspur - Stream 3"
+            "display_name": "Manchester City vs Bradford - Stream 3"
           },
           {
             "label": "main.m3u8",
             "url": "https://daffodil.shadow-ran.online/main.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
             "path": "main.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Manchester City vs Bradford",
+            "matchup": {
+              "home": "Manchester City",
+              "away": "Bradford"
+            },
+            "display_name": "Manchester City vs Bradford - main.m3u8"
+          },
+          {
+            "label": "dep.m3u8",
+            "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "dep.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Manchester City vs Bradford",
+            "matchup": {
+              "home": "Manchester City",
+              "away": "Bradford"
+            },
+            "display_name": "Manchester City vs Bradford - dep.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Colchester United vs Port Vale",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Colchester United",
+          "away": "Port Vale"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-3",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/port.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-3",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "port.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-3",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Colchester United vs Port Vale",
+            "matchup": {
+              "home": "Colchester United",
+              "away": "Port Vale"
+            },
+            "display_name": "Colchester United vs Port Vale - Stream 1"
+          },
+          {
+            "label": "port.m3u8",
+            "url": "https://daffodil.shadow-ran.online/port.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-3",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "port.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-3",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Colchester United vs Port Vale",
+            "matchup": {
+              "home": "Colchester United",
+              "away": "Port Vale"
+            },
+            "display_name": "Colchester United vs Port Vale - port.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Doncaster Rovers vs Oxford",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Doncaster Rovers",
+          "away": "Oxford"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-4",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/oxford.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-4",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "oxford.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-4",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Doncaster Rovers vs Oxford",
+            "matchup": {
+              "home": "Doncaster Rovers",
+              "away": "Oxford"
+            },
+            "display_name": "Doncaster Rovers vs Oxford - Stream 1"
+          },
+          {
+            "label": "oxford.m3u8",
+            "url": "https://daffodil.shadow-ran.online/oxford.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-4",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "oxford.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-4",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Doncaster Rovers vs Oxford",
+            "matchup": {
+              "home": "Doncaster Rovers",
+              "away": "Oxford"
+            },
+            "display_name": "Doncaster Rovers vs Oxford - oxford.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Barcelona vs Real Zaragoza",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Barcelona",
+          "away": "Real Zaragoza"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-5",
+        "streams": [
+          {
+            "label": "Stream 2 (ES)",
+            "url": "https://admin2.shadow-ran.online/dep.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "dep.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -321,12 +389,92 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Hull City vs Tottenham Hotspur",
+            "event_title": "Barcelona vs Real Zaragoza",
             "matchup": {
-              "home": "Hull City",
-              "away": "Tottenham Hotspur"
+              "home": "Barcelona",
+              "away": "Real Zaragoza"
             },
-            "display_name": "Hull City vs Tottenham Hotspur - main.m3u8"
+            "display_name": "Barcelona vs Real Zaragoza - Stream 2 (ES)"
+          },
+          {
+            "label": "Stream 3 (EN)",
+            "url": "https://admin2.shadow-ran.online/prem.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "prem.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Barcelona vs Real Zaragoza",
+            "matchup": {
+              "home": "Barcelona",
+              "away": "Real Zaragoza"
+            },
+            "display_name": "Barcelona vs Real Zaragoza - Stream 3 (EN)"
+          }
+        ]
+      },
+      {
+        "title": "Bologna vs Palermo",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Bologna",
+          "away": "Palermo"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-6",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://tedesco.shadow-ran.online/cbssn.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "tedesco",
+            "path": "cbssn.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-6",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bologna vs Palermo",
+            "matchup": {
+              "home": "Bologna",
+              "away": "Palermo"
+            },
+            "display_name": "Bologna vs Palermo - Stream 1"
+          },
+          {
+            "label": "cbssn.m3u8",
+            "url": "https://daffodil.shadow-ran.online/cbssn.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "cbssn.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-6",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bologna vs Palermo",
+            "matchup": {
+              "home": "Bologna",
+              "away": "Palermo"
+            },
+            "display_name": "Bologna vs Palermo - cbssn.m3u8"
           }
         ]
       }
@@ -334,21 +482,21 @@
     "mlb": [],
     "nba": [
       {
-        "title": "Toronto Raptors vs Charlotte Hornets",
+        "title": "San Antonio Spurs vs Cleveland Cavaliers",
         "sport": "nba",
         "matchup": {
-          "home": "Toronto Raptors",
-          "away": "Charlotte Hornets"
+          "home": "San Antonio Spurs",
+          "away": "Cleveland Cavaliers"
         },
         "page": "https://roxiestreams.info/nba-streams-1",
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba.m3u8",
+            "url": "https://tedesco.shadow-ran.online/nba.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nba-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "tedesco",
             "path": "nba.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nba-streams-1",
@@ -358,12 +506,12 @@
             },
             "drm_keys": null,
             "sport": "nba",
-            "event_title": "Toronto Raptors vs Charlotte Hornets",
+            "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
             "matchup": {
-              "home": "Toronto Raptors",
-              "away": "Charlotte Hornets"
+              "home": "San Antonio Spurs",
+              "away": "Cleveland Cavaliers"
             },
-            "display_name": "Toronto Raptors vs Charlotte Hornets - Stream 1"
+            "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
           },
           {
             "label": "nba.m3u8",
@@ -381,145 +529,31 @@
             },
             "drm_keys": null,
             "sport": "nba",
-            "event_title": "Toronto Raptors vs Charlotte Hornets",
+            "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
             "matchup": {
-              "home": "Toronto Raptors",
-              "away": "Charlotte Hornets"
+              "home": "San Antonio Spurs",
+              "away": "Cleveland Cavaliers"
             },
-            "display_name": "Toronto Raptors vs Charlotte Hornets - nba.m3u8"
+            "display_name": "San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8"
           }
         ]
       },
       {
-        "title": "Minnesota Timberwolves vs Utah Jazz",
+        "title": "Denver Nuggets vs Portland Trail Blazers",
         "sport": "nba",
         "matchup": {
-          "home": "Minnesota Timberwolves",
-          "away": "Utah Jazz"
-        },
-        "page": "https://roxiestreams.info/nba-streams-10",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba10.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-10",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nba10.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-10",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Minnesota Timberwolves vs Utah Jazz",
-            "matchup": {
-              "home": "Minnesota Timberwolves",
-              "away": "Utah Jazz"
-            },
-            "display_name": "Minnesota Timberwolves vs Utah Jazz - Stream 1"
-          },
-          {
-            "label": "nba10.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba10.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-10",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba10.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-10",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Minnesota Timberwolves vs Utah Jazz",
-            "matchup": {
-              "home": "Minnesota Timberwolves",
-              "away": "Utah Jazz"
-            },
-            "display_name": "Minnesota Timberwolves vs Utah Jazz - nba10.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "New Orleans Pelicans vs Los Angeles Lakers",
-        "sport": "nba",
-        "matchup": {
-          "home": "New Orleans Pelicans",
-          "away": "Los Angeles Lakers"
-        },
-        "page": "https://roxiestreams.info/nba-streams-11",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba11.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-11",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nba11.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-11",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "New Orleans Pelicans vs Los Angeles Lakers",
-            "matchup": {
-              "home": "New Orleans Pelicans",
-              "away": "Los Angeles Lakers"
-            },
-            "display_name": "New Orleans Pelicans vs Los Angeles Lakers - Stream 1"
-          },
-          {
-            "label": "nba11.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba11.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-11",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba11.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-11",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "New Orleans Pelicans vs Los Angeles Lakers",
-            "matchup": {
-              "home": "New Orleans Pelicans",
-              "away": "Los Angeles Lakers"
-            },
-            "display_name": "New Orleans Pelicans vs Los Angeles Lakers - nba11.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Brooklyn Nets vs Detroit Pistons",
-        "sport": "nba",
-        "matchup": {
-          "home": "Brooklyn Nets",
-          "away": "Detroit Pistons"
+          "home": "Denver Nuggets",
+          "away": "Portland Trail Blazers"
         },
         "page": "https://roxiestreams.info/nba-streams-2",
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba2.m3u8",
+            "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nba-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "tedesco",
             "path": "nba2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nba-streams-2",
@@ -529,12 +563,12 @@
             },
             "drm_keys": null,
             "sport": "nba",
-            "event_title": "Brooklyn Nets vs Detroit Pistons",
+            "event_title": "Denver Nuggets vs Portland Trail Blazers",
             "matchup": {
-              "home": "Brooklyn Nets",
-              "away": "Detroit Pistons"
+              "home": "Denver Nuggets",
+              "away": "Portland Trail Blazers"
             },
-            "display_name": "Brooklyn Nets vs Detroit Pistons - Stream 1"
+            "display_name": "Denver Nuggets vs Portland Trail Blazers - Stream 1"
           },
           {
             "label": "nba2.m3u8",
@@ -552,504 +586,105 @@
             },
             "drm_keys": null,
             "sport": "nba",
-            "event_title": "Brooklyn Nets vs Detroit Pistons",
+            "event_title": "Denver Nuggets vs Portland Trail Blazers",
             "matchup": {
-              "home": "Brooklyn Nets",
-              "away": "Detroit Pistons"
+              "home": "Denver Nuggets",
+              "away": "Portland Trail Blazers"
             },
-            "display_name": "Brooklyn Nets vs Detroit Pistons - nba2.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Philadelphia 76ers vs Orlando Magic",
-        "sport": "nba",
-        "matchup": {
-          "home": "Philadelphia 76ers",
-          "away": "Orlando Magic"
-        },
-        "page": "https://roxiestreams.info/nba-streams-3",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/nba3.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "nba3.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Philadelphia 76ers vs Orlando Magic",
-            "matchup": {
-              "home": "Philadelphia 76ers",
-              "away": "Orlando Magic"
-            },
-            "display_name": "Philadelphia 76ers vs Orlando Magic - Stream 1"
-          },
-          {
-            "label": "nba3.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba3.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba3.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Philadelphia 76ers vs Orlando Magic",
-            "matchup": {
-              "home": "Philadelphia 76ers",
-              "away": "Orlando Magic"
-            },
-            "display_name": "Philadelphia 76ers vs Orlando Magic - nba3.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Washington Wizards vs Boston Celtics",
-        "sport": "nba",
-        "matchup": {
-          "home": "Washington Wizards",
-          "away": "Boston Celtics"
-        },
-        "page": "https://roxiestreams.info/nba-streams-4",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/nba4.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "nba4.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Washington Wizards vs Boston Celtics",
-            "matchup": {
-              "home": "Washington Wizards",
-              "away": "Boston Celtics"
-            },
-            "display_name": "Washington Wizards vs Boston Celtics - Stream 1"
-          },
-          {
-            "label": "nba4.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba4.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Washington Wizards vs Boston Celtics",
-            "matchup": {
-              "home": "Washington Wizards",
-              "away": "Boston Celtics"
-            },
-            "display_name": "Washington Wizards vs Boston Celtics - nba4.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Miami Heat vs Chicago Bulls",
-        "sport": "nba",
-        "matchup": {
-          "home": "Miami Heat",
-          "away": "Chicago Bulls"
-        },
-        "page": "https://roxiestreams.info/nba-streams-5",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba5.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-5",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nba5.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-5",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Miami Heat vs Chicago Bulls",
-            "matchup": {
-              "home": "Miami Heat",
-              "away": "Chicago Bulls"
-            },
-            "display_name": "Miami Heat vs Chicago Bulls - Stream 1"
-          },
-          {
-            "label": "nba5.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba5.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-5",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba5.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-5",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Miami Heat vs Chicago Bulls",
-            "matchup": {
-              "home": "Miami Heat",
-              "away": "Chicago Bulls"
-            },
-            "display_name": "Miami Heat vs Chicago Bulls - nba5.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Milwaukee Bucks vs Dallas Mavericks",
-        "sport": "nba",
-        "matchup": {
-          "home": "Milwaukee Bucks",
-          "away": "Dallas Mavericks"
-        },
-        "page": "https://roxiestreams.info/nba-streams-6",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba6.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nba6.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Milwaukee Bucks vs Dallas Mavericks",
-            "matchup": {
-              "home": "Milwaukee Bucks",
-              "away": "Dallas Mavericks"
-            },
-            "display_name": "Milwaukee Bucks vs Dallas Mavericks - Stream 1"
-          },
-          {
-            "label": "nba6.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba6.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba6.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Milwaukee Bucks vs Dallas Mavericks",
-            "matchup": {
-              "home": "Milwaukee Bucks",
-              "away": "Dallas Mavericks"
-            },
-            "display_name": "Milwaukee Bucks vs Dallas Mavericks - nba6.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Golden State Warriors vs Memphis Grizzlies",
-        "sport": "nba",
-        "matchup": {
-          "home": "Golden State Warriors",
-          "away": "Memphis Grizzlies"
-        },
-        "page": "https://roxiestreams.info/nba-streams-7",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba7.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nba7.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Golden State Warriors vs Memphis Grizzlies",
-            "matchup": {
-              "home": "Golden State Warriors",
-              "away": "Memphis Grizzlies"
-            },
-            "display_name": "Golden State Warriors vs Memphis Grizzlies - Stream 1"
-          },
-          {
-            "label": "nba7.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba7.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba7.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Golden State Warriors vs Memphis Grizzlies",
-            "matchup": {
-              "home": "Golden State Warriors",
-              "away": "Memphis Grizzlies"
-            },
-            "display_name": "Golden State Warriors vs Memphis Grizzlies - nba7.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "New York Knicks vs Houston Rockets",
-        "sport": "nba",
-        "matchup": {
-          "home": "New York Knicks",
-          "away": "Houston Rockets"
-        },
-        "page": "https://roxiestreams.info/nba-streams-8",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/nba8.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-8",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "nba8.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-8",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "New York Knicks vs Houston Rockets",
-            "matchup": {
-              "home": "New York Knicks",
-              "away": "Houston Rockets"
-            },
-            "display_name": "New York Knicks vs Houston Rockets - Stream 1"
-          },
-          {
-            "label": "nba8.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba8.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-8",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba8.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-8",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "New York Knicks vs Houston Rockets",
-            "matchup": {
-              "home": "New York Knicks",
-              "away": "Houston Rockets"
-            },
-            "display_name": "New York Knicks vs Houston Rockets - nba8.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Atlanta Hawks vs Phoenix Suns",
-        "sport": "nba",
-        "matchup": {
-          "home": "Atlanta Hawks",
-          "away": "Phoenix Suns"
-        },
-        "page": "https://roxiestreams.info/nba-streams-9",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://temp.shadow-ran.online/nba9.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-9",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp",
-            "path": "nba9.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-9",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Atlanta Hawks vs Phoenix Suns",
-            "matchup": {
-              "home": "Atlanta Hawks",
-              "away": "Phoenix Suns"
-            },
-            "display_name": "Atlanta Hawks vs Phoenix Suns - Stream 1"
-          },
-          {
-            "label": "nba9.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba9.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-9",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba9.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-9",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Atlanta Hawks vs Phoenix Suns",
-            "matchup": {
-              "home": "Atlanta Hawks",
-              "away": "Phoenix Suns"
-            },
-            "display_name": "Atlanta Hawks vs Phoenix Suns - nba9.m3u8"
+            "display_name": "Denver Nuggets vs Portland Trail Blazers - nba2.m3u8"
           }
         ]
       }
     ],
     "nfl": [
       {
-        "title": "Pittsburgh Steelers vs Jacksonville Jaguars",
+        "title": "Buffalo vs North Texas",
         "sport": "nfl",
         "matchup": {
-          "home": "Pittsburgh Steelers",
-          "away": "Jacksonville Jaguars"
+          "home": "Buffalo",
+          "away": "North Texas"
         },
-        "page": "https://roxiestreams.info/nfl-streams-1",
+        "page": "https://roxiestreams.info/ncaa-streams-1",
         "streams": [
           {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/nfl.m3u8",
+            "label": "Stream 1",
+            "url": "https://tedesco.shadow-ran.online/ncaa.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-1",
+            "source_page": "https://roxiestreams.info/ncaa-streams-1",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "tedesco",
+            "path": "ncaa.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ncaa-streams-1",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "Buffalo vs North Texas",
+            "matchup": {
+              "home": "Buffalo",
+              "away": "North Texas"
+            },
+            "display_name": "Buffalo vs North Texas - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ncaa-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "nfl.m3u8",
+            "path": "ncaa.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-1",
+              "Referer": "https://roxiestreams.info/ncaa-streams-1",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
+            "event_title": "Buffalo vs North Texas",
             "matchup": {
-              "home": "Pittsburgh Steelers",
-              "away": "Jacksonville Jaguars"
+              "home": "Buffalo",
+              "away": "North Texas"
             },
-            "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - Stream 2"
+            "display_name": "Buffalo vs North Texas - Stream 2"
           },
           {
-            "label": "Stream 3",
-            "url": "https://temp2.shadow-ran.online/nfl.m3u8",
+            "label": "ncaa.m3u8",
+            "url": "https://daffodil.shadow-ran.online/ncaa.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp2",
-            "path": "nfl.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
-            "matchup": {
-              "home": "Pittsburgh Steelers",
-              "away": "Jacksonville Jaguars"
-            },
-            "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - Stream 3"
-          },
-          {
-            "label": "nfl.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nfl.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-1",
+            "source_page": "https://roxiestreams.info/ncaa-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "nfl.m3u8",
+            "path": "ncaa.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-1",
+              "Referer": "https://roxiestreams.info/ncaa-streams-1",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
+            "event_title": "Buffalo vs North Texas",
             "matchup": {
-              "home": "Pittsburgh Steelers",
-              "away": "Jacksonville Jaguars"
+              "home": "Buffalo",
+              "away": "North Texas"
             },
-            "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - nfl.m3u8"
+            "display_name": "Buffalo vs North Texas - ncaa.m3u8"
           }
         ]
       }
     ],
     "nhl": [
       {
-        "title": "Buffalo Sabres vs Ottawa Senators",
+        "title": "Florida Panthers vs Boston Bruins",
         "sport": "nhl",
         "matchup": {
-          "home": "Buffalo Sabres",
-          "away": "Ottawa Senators"
+          "home": "Florida Panthers",
+          "away": "Boston Bruins"
         },
         "page": "https://roxiestreams.info/nhl-streams-1",
         "streams": [
@@ -1069,12 +704,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Buffalo Sabres vs Ottawa Senators",
+            "event_title": "Florida Panthers vs Boston Bruins",
             "matchup": {
-              "home": "Buffalo Sabres",
-              "away": "Ottawa Senators"
+              "home": "Florida Panthers",
+              "away": "Boston Bruins"
             },
-            "display_name": "Buffalo Sabres vs Ottawa Senators - Stream 1"
+            "display_name": "Florida Panthers vs Boston Bruins - Stream 1"
           },
           {
             "label": "nhl.m3u8",
@@ -1092,31 +727,93 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Buffalo Sabres vs Ottawa Senators",
+            "event_title": "Florida Panthers vs Boston Bruins",
             "matchup": {
-              "home": "Buffalo Sabres",
-              "away": "Ottawa Senators"
+              "home": "Florida Panthers",
+              "away": "Boston Bruins"
             },
-            "display_name": "Buffalo Sabres vs Ottawa Senators - nhl.m3u8"
+            "display_name": "Florida Panthers vs Boston Bruins - nhl.m3u8"
           }
         ]
       },
       {
-        "title": "Florida Panthers vs Philadelphia Flyers",
+        "title": "New York Islanders vs Utah Mammoth",
         "sport": "nhl",
         "matchup": {
-          "home": "Florida Panthers",
-          "away": "Philadelphia Flyers"
+          "home": "New York Islanders",
+          "away": "Utah Mammoth"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-10",
+        "streams": [
+          {
+            "label": "Direct Link",
+            "url": "https://admin2.formaturamaxi.com.br/nhl10.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-10",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-10",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "New York Islanders vs Utah Mammoth",
+            "matchup": {
+              "home": "New York Islanders",
+              "away": "Utah Mammoth"
+            },
+            "display_name": "New York Islanders vs Utah Mammoth"
+          }
+        ]
+      },
+      {
+        "title": "Washington Capitals vs Dallas Stars",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Washington Capitals",
+          "away": "Dallas Stars"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-11",
+        "streams": [
+          {
+            "label": "Direct Link",
+            "url": "https://admin2.formaturamaxi.com.br/nhl11.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-11",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-11",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Washington Capitals vs Dallas Stars",
+            "matchup": {
+              "home": "Washington Capitals",
+              "away": "Dallas Stars"
+            },
+            "display_name": "Washington Capitals vs Dallas Stars"
+          }
+        ]
+      },
+      {
+        "title": "Calgary Flames vs Buffalo Sabres",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Calgary Flames",
+          "away": "Buffalo Sabres"
         },
         "page": "https://roxiestreams.info/nhl-streams-2",
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
+            "url": "https://tedesco.shadow-ran.online/nhl2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nhl-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "tedesco",
             "path": "nhl2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nhl-streams-2",
@@ -1126,12 +823,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Florida Panthers vs Philadelphia Flyers",
+            "event_title": "Calgary Flames vs Buffalo Sabres",
             "matchup": {
-              "home": "Florida Panthers",
-              "away": "Philadelphia Flyers"
+              "home": "Calgary Flames",
+              "away": "Buffalo Sabres"
             },
-            "display_name": "Florida Panthers vs Philadelphia Flyers - Stream 1"
+            "display_name": "Calgary Flames vs Buffalo Sabres - Stream 1"
           },
           {
             "label": "nhl2.m3u8",
@@ -1149,21 +846,21 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Florida Panthers vs Philadelphia Flyers",
+            "event_title": "Calgary Flames vs Buffalo Sabres",
             "matchup": {
-              "home": "Florida Panthers",
-              "away": "Philadelphia Flyers"
+              "home": "Calgary Flames",
+              "away": "Buffalo Sabres"
             },
-            "display_name": "Florida Panthers vs Philadelphia Flyers - nhl2.m3u8"
+            "display_name": "Calgary Flames vs Buffalo Sabres - nhl2.m3u8"
           }
         ]
       },
       {
-        "title": "Edmonton Oilers vs Montreal Canadiens",
+        "title": "New York Rangers vs New Jersey Devils",
         "sport": "nhl",
         "matchup": {
-          "home": "Edmonton Oilers",
-          "away": "Montreal Canadiens"
+          "home": "New York Rangers",
+          "away": "New Jersey Devils"
         },
         "page": "https://roxiestreams.info/nhl-streams-3",
         "streams": [
@@ -1183,12 +880,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Edmonton Oilers vs Montreal Canadiens",
+            "event_title": "New York Rangers vs New Jersey Devils",
             "matchup": {
-              "home": "Edmonton Oilers",
-              "away": "Montreal Canadiens"
+              "home": "New York Rangers",
+              "away": "New Jersey Devils"
             },
-            "display_name": "Edmonton Oilers vs Montreal Canadiens - Stream 1"
+            "display_name": "New York Rangers vs New Jersey Devils - Stream 1"
           },
           {
             "label": "nhl3.m3u8",
@@ -1206,21 +903,21 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Edmonton Oilers vs Montreal Canadiens",
+            "event_title": "New York Rangers vs New Jersey Devils",
             "matchup": {
-              "home": "Edmonton Oilers",
-              "away": "Montreal Canadiens"
+              "home": "New York Rangers",
+              "away": "New Jersey Devils"
             },
-            "display_name": "Edmonton Oilers vs Montreal Canadiens - nhl3.m3u8"
+            "display_name": "New York Rangers vs New Jersey Devils - nhl3.m3u8"
           }
         ]
       },
       {
-        "title": "Utah Mammoth vs Colorado Avalanche",
+        "title": "Tampa Bay Lightning vs Pittsburgh Penguins",
         "sport": "nhl",
         "matchup": {
-          "home": "Utah Mammoth",
-          "away": "Colorado Avalanche"
+          "home": "Tampa Bay Lightning",
+          "away": "Pittsburgh Penguins"
         },
         "page": "https://roxiestreams.info/nhl-streams-4",
         "streams": [
@@ -1240,12 +937,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Colorado Avalanche",
+            "event_title": "Tampa Bay Lightning vs Pittsburgh Penguins",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Colorado Avalanche"
+              "home": "Tampa Bay Lightning",
+              "away": "Pittsburgh Penguins"
             },
-            "display_name": "Utah Mammoth vs Colorado Avalanche - Stream 1"
+            "display_name": "Tampa Bay Lightning vs Pittsburgh Penguins - Stream 1"
           },
           {
             "label": "nhl4.m3u8",
@@ -1263,29 +960,32 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Colorado Avalanche",
+            "event_title": "Tampa Bay Lightning vs Pittsburgh Penguins",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Colorado Avalanche"
+              "home": "Tampa Bay Lightning",
+              "away": "Pittsburgh Penguins"
             },
-            "display_name": "Utah Mammoth vs Colorado Avalanche - nhl4.m3u8"
+            "display_name": "Tampa Bay Lightning vs Pittsburgh Penguins - nhl4.m3u8"
           }
         ]
       },
       {
-        "title": "Vancouver Canucks vs San Jose Sharks",
+        "title": "Carolina Hurricanes vs Columbus Blue Jackets",
         "sport": "nhl",
         "matchup": {
-          "home": "Vancouver Canucks",
-          "away": "San Jose Sharks"
+          "home": "Carolina Hurricanes",
+          "away": "Columbus Blue Jackets"
         },
         "page": "https://roxiestreams.info/nhl-streams-5",
         "streams": [
           {
-            "label": "Direct Link",
-            "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/nhl5.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nhl-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "nhl5.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nhl-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -1294,19 +994,218 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Vancouver Canucks vs San Jose Sharks",
+            "event_title": "Carolina Hurricanes vs Columbus Blue Jackets",
             "matchup": {
-              "home": "Vancouver Canucks",
-              "away": "San Jose Sharks"
+              "home": "Carolina Hurricanes",
+              "away": "Columbus Blue Jackets"
             },
-            "display_name": "Vancouver Canucks vs San Jose Sharks"
+            "display_name": "Carolina Hurricanes vs Columbus Blue Jackets - Stream 1"
+          },
+          {
+            "label": "nhl5.m3u8",
+            "url": "https://daffodil.shadow-ran.online/nhl5.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "nhl5.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Carolina Hurricanes vs Columbus Blue Jackets",
+            "matchup": {
+              "home": "Carolina Hurricanes",
+              "away": "Columbus Blue Jackets"
+            },
+            "display_name": "Carolina Hurricanes vs Columbus Blue Jackets - nhl5.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Los Angeles Kings vs Detroit Red Wings",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Los Angeles Kings",
+          "away": "Detroit Red Wings"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-6",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "nhl6.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-6",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Los Angeles Kings vs Detroit Red Wings",
+            "matchup": {
+              "home": "Los Angeles Kings",
+              "away": "Detroit Red Wings"
+            },
+            "display_name": "Los Angeles Kings vs Detroit Red Wings - Stream 1"
+          },
+          {
+            "label": "nhl6.m3u8",
+            "url": "https://daffodil.shadow-ran.online/nhl6.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "nhl6.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-6",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Los Angeles Kings vs Detroit Red Wings",
+            "matchup": {
+              "home": "Los Angeles Kings",
+              "away": "Detroit Red Wings"
+            },
+            "display_name": "Los Angeles Kings vs Detroit Red Wings - nhl6.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Winnipeg Jets vs St. Louis Blues",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Winnipeg Jets",
+          "away": "St. Louis Blues"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-7",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/nhl7.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "nhl7.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Winnipeg Jets vs St. Louis Blues",
+            "matchup": {
+              "home": "Winnipeg Jets",
+              "away": "St. Louis Blues"
+            },
+            "display_name": "Winnipeg Jets vs St. Louis Blues - Stream 1"
+          },
+          {
+            "label": "nhl7.m3u8",
+            "url": "https://daffodil.shadow-ran.online/nhl7.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "nhl7.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Winnipeg Jets vs St. Louis Blues",
+            "matchup": {
+              "home": "Winnipeg Jets",
+              "away": "St. Louis Blues"
+            },
+            "display_name": "Winnipeg Jets vs St. Louis Blues - nhl7.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Seattle Kraken vs Nashville Predators",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Seattle Kraken",
+          "away": "Nashville Predators"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-8",
+        "streams": [
+          {
+            "label": "Direct Link",
+            "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-8",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Seattle Kraken vs Nashville Predators",
+            "matchup": {
+              "home": "Seattle Kraken",
+              "away": "Nashville Predators"
+            },
+            "display_name": "Seattle Kraken vs Nashville Predators"
+          }
+        ]
+      },
+      {
+        "title": "Toronto Maple Leafs vs Minnesota Wild",
+        "sport": "nhl",
+        "matchup": {
+          "home": "Toronto Maple Leafs",
+          "away": "Minnesota Wild"
+        },
+        "page": "https://roxiestreams.info/nhl-streams-9",
+        "streams": [
+          {
+            "label": "Direct Link",
+            "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nhl-streams-9",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nhl-streams-9",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nhl",
+            "event_title": "Toronto Maple Leafs vs Minnesota Wild",
+            "matchup": {
+              "home": "Toronto Maple Leafs",
+              "away": "Minnesota Wild"
+            },
+            "display_name": "Toronto Maple Leafs vs Minnesota Wild"
           }
         ]
       }
     ],
     "fighting": [
       {
-        "title": "WWE RAW (Double Header)",
+        "title": "WWE NXT",
         "sport": "fighting",
         "matchup": null,
         "page": "https://roxiestreams.info/wwe-streams",
@@ -1327,17 +1226,17 @@
             },
             "drm_keys": null,
             "sport": "fighting",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - Stream 1"
+            "display_name": "WWE NXT - Stream 1"
           },
           {
             "label": "Stream 2",
-            "url": "https://tedesco.shadow-ran.online/wwe.m3u8",
+            "url": "https://admin.shadow-ran.online/wwe.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/wwe-streams",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
+            "subdomain": "admin",
             "path": "wwe.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/wwe-streams",
@@ -1347,9 +1246,9 @@
             },
             "drm_keys": null,
             "sport": "fighting",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - Stream 2"
+            "display_name": "WWE NXT - Stream 2"
           },
           {
             "label": "wwe.m3u8",
@@ -1367,9 +1266,9 @@
             },
             "drm_keys": null,
             "sport": "fighting",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - wwe.m3u8"
+            "display_name": "WWE NXT - wwe.m3u8"
           }
         ]
       }
@@ -1434,9 +1333,59 @@
       }
     ],
     "multiview": [],
+    "darts": [
+      {
+        "title": "World Darts - Day 5",
+        "sport": "darts",
+        "matchup": null,
+        "page": "https://roxiestreams.info/darts",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/darts.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/darts",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "darts.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/darts",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "darts",
+            "event_title": "World Darts - Day 5",
+            "matchup": null,
+            "display_name": "World Darts - Day 5 - Stream 1"
+          },
+          {
+            "label": "darts.m3u8",
+            "url": "https://daffodil.shadow-ran.online/darts.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/darts",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "darts.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/darts",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "darts",
+            "event_title": "World Darts - Day 5",
+            "matchup": null,
+            "display_name": "World Darts - Day 5 - darts.m3u8"
+          }
+        ]
+      }
+    ],
     "wwe": [
       {
-        "title": "WWE RAW (Double Header)",
+        "title": "WWE NXT",
         "sport": "wwe",
         "matchup": null,
         "page": "https://roxiestreams.info/wwe-streams",
@@ -1457,17 +1406,17 @@
             },
             "drm_keys": null,
             "sport": "wwe",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - Stream 1"
+            "display_name": "WWE NXT - Stream 1"
           },
           {
             "label": "Stream 2",
-            "url": "https://tedesco.shadow-ran.online/wwe.m3u8",
+            "url": "https://admin.shadow-ran.online/wwe.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/wwe-streams",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
+            "subdomain": "admin",
             "path": "wwe.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/wwe-streams",
@@ -1477,9 +1426,9 @@
             },
             "drm_keys": null,
             "sport": "wwe",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - Stream 2"
+            "display_name": "WWE NXT - Stream 2"
           },
           {
             "label": "wwe.m3u8",
@@ -1497,9 +1446,9 @@
             },
             "drm_keys": null,
             "sport": "wwe",
-            "event_title": "WWE RAW (Double Header)",
+            "event_title": "WWE NXT",
             "matchup": null,
-            "display_name": "WWE RAW (Double Header) - wwe.m3u8"
+            "display_name": "WWE NXT - wwe.m3u8"
           }
         ]
       }
@@ -1523,12 +1472,13 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Gaziantep FK vs Beşiktaş",
-        "Atalanta vs Genoa",
-        "Juventus vs Monza",
-        "Espanyol vs Celta De Vigo",
-        "Hull City vs Tottenham Hotspur",
-        "Benfica vs Sporting Braga",
+        "Al-Ahli vs Al Ittifaq",
+        "Zamora vs Real Betis",
+        "Colchester United vs Port Vale",
+        "Doncaster Rovers vs Oxford",
+        "Barcelona vs Real Zaragoza",
+        "Bologna vs Palermo",
+        "Manchester City vs Bradford",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -1573,28 +1523,32 @@
           "url": "https://roxiestreams.info/multiview"
         },
         {
-          "label": "Gaziantep FK vs Beşiktaş",
+          "label": "Al-Ahli vs Al Ittifaq",
           "url": "https://roxiestreams.info/soccer-streams-1"
         },
         {
-          "label": "Atalanta vs Genoa",
+          "label": "Zamora vs Real Betis",
           "url": "https://roxiestreams.info/soccer-streams-2"
         },
         {
-          "label": "Juventus vs Monza",
+          "label": "Colchester United vs Port Vale",
           "url": "https://roxiestreams.info/soccer-streams-3"
         },
         {
-          "label": "Espanyol vs Celta De Vigo",
+          "label": "Doncaster Rovers vs Oxford",
           "url": "https://roxiestreams.info/soccer-streams-4"
         },
         {
-          "label": "Hull City vs Tottenham Hotspur",
+          "label": "Barcelona vs Real Zaragoza",
           "url": "https://roxiestreams.info/soccer-streams-5"
         },
         {
-          "label": "Benfica vs Sporting Braga",
-          "url": "https://roxiestreams.info/soccer-streams-1"
+          "label": "Bologna vs Palermo",
+          "url": "https://roxiestreams.info/soccer-streams-6"
+        },
+        {
+          "label": "Manchester City vs Bradford",
+          "url": "https://roxiestreams.info/soccer-streams-7"
         },
         {
           "label": "Stream Request (Discord)",
@@ -1618,7 +1572,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -1684,9 +1637,141 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/soccer-streams-7": {
+      "url": "https://roxiestreams.info/soccer-streams-7",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
         "Stream 1 (PC)",
         "Stream 2",
         "Stream 3",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/soccer-streams-3": {
+      "url": "https://roxiestreams.info/soccer-streams-3",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -1818,9 +1903,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2",
-        "Stream 3",
+        "Stream 1 (PC EN)",
+        "Stream 2 (ES)",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -1871,8 +1956,8 @@
         }
       ]
     },
-    "https://roxiestreams.info/soccer-streams-3": {
-      "url": "https://roxiestreams.info/soccer-streams-3",
+    "https://roxiestreams.info/soccer-streams-6": {
+      "url": "https://roxiestreams.info/soccer-streams-6",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -1886,9 +1971,7 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2",
-        "Stream 3",
+        "Stream 1",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2023,17 +2106,8 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Toronto Raptors vs Charlotte Hornets",
-        "Brooklyn Nets vs Detroit Pistons",
-        "Philadelphia 76ers vs Orlando Magic",
-        "Washington Wizards vs Boston Celtics",
-        "Miami Heat vs Chicago Bulls",
-        "Milwaukee Bucks vs Dallas Mavericks",
-        "Golden State Warriors vs Memphis Grizzlies",
-        "New York Knicks vs Houston Rockets",
-        "Atlanta Hawks vs Phoenix Suns",
-        "Minnesota Timberwolves vs Utah Jazz",
-        "New Orleans Pelicans vs Los Angeles Lakers",
+        "San Antonio Spurs vs Cleveland Cavaliers",
+        "Denver Nuggets vs Portland Trail Blazers",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -2078,48 +2152,12 @@
           "url": "https://roxiestreams.info/multiview"
         },
         {
-          "label": "Toronto Raptors vs Charlotte Hornets",
+          "label": "San Antonio Spurs vs Cleveland Cavaliers",
           "url": "https://roxiestreams.info/nba-streams-1"
         },
         {
-          "label": "Brooklyn Nets vs Detroit Pistons",
+          "label": "Denver Nuggets vs Portland Trail Blazers",
           "url": "https://roxiestreams.info/nba-streams-2"
-        },
-        {
-          "label": "Philadelphia 76ers vs Orlando Magic",
-          "url": "https://roxiestreams.info/nba-streams-3"
-        },
-        {
-          "label": "Washington Wizards vs Boston Celtics",
-          "url": "https://roxiestreams.info/nba-streams-4"
-        },
-        {
-          "label": "Miami Heat vs Chicago Bulls",
-          "url": "https://roxiestreams.info/nba-streams-5"
-        },
-        {
-          "label": "Milwaukee Bucks vs Dallas Mavericks",
-          "url": "https://roxiestreams.info/nba-streams-6"
-        },
-        {
-          "label": "Golden State Warriors vs Memphis Grizzlies",
-          "url": "https://roxiestreams.info/nba-streams-7"
-        },
-        {
-          "label": "New York Knicks vs Houston Rockets",
-          "url": "https://roxiestreams.info/nba-streams-8"
-        },
-        {
-          "label": "Atlanta Hawks vs Phoenix Suns",
-          "url": "https://roxiestreams.info/nba-streams-9"
-        },
-        {
-          "label": "Minnesota Timberwolves vs Utah Jazz",
-          "url": "https://roxiestreams.info/nba-streams-10"
-        },
-        {
-          "label": "New Orleans Pelicans vs Los Angeles Lakers",
-          "url": "https://roxiestreams.info/nba-streams-11"
         },
         {
           "label": "Stream Request (Discord)",
@@ -2129,138 +2167,6 @@
     },
     "https://roxiestreams.info/nba-streams-1": {
       "url": "https://roxiestreams.info/nba-streams-1",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-10": {
-      "url": "https://roxiestreams.info/nba-streams-10",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-11": {
-      "url": "https://roxiestreams.info/nba-streams-11",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -2391,473 +2297,12 @@
         }
       ]
     },
-    "https://roxiestreams.info/nba-streams-3": {
-      "url": "https://roxiestreams.info/nba-streams-3",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-4": {
-      "url": "https://roxiestreams.info/nba-streams-4",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-5": {
-      "url": "https://roxiestreams.info/nba-streams-5",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-6": {
-      "url": "https://roxiestreams.info/nba-streams-6",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-7": {
-      "url": "https://roxiestreams.info/nba-streams-7",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-8": {
-      "url": "https://roxiestreams.info/nba-streams-8",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nba-streams-9": {
-      "url": "https://roxiestreams.info/nba-streams-9",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
     "https://roxiestreams.info/nfl": {
       "url": "https://roxiestreams.info/nfl",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [
-        "Upcoming NFL Events"
+        "Upcoming NFL Events",
+        "College Football Games"
       ],
       "controls": [
         "RoxieStreams",
@@ -2870,7 +2315,8 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Pittsburgh Steelers vs Jacksonville Jaguars"
+        "Kennesaw State vs Tulsa",
+        "Buffalo vs North Texas"
       ],
       "links": [
         {
@@ -2914,13 +2360,17 @@
           "url": "https://roxiestreams.info/multiview"
         },
         {
-          "label": "Pittsburgh Steelers vs Jacksonville Jaguars",
-          "url": "https://roxiestreams.info/nfl-streams-1"
+          "label": "Kennesaw State vs Tulsa",
+          "url": "https://roxiestreams.info/ncaa-streams-1"
+        },
+        {
+          "label": "Buffalo vs North Texas",
+          "url": "https://roxiestreams.info/ncaa-streams-1"
         }
       ]
     },
-    "https://roxiestreams.info/nfl-streams-1": {
-      "url": "https://roxiestreams.info/nfl-streams-1",
+    "https://roxiestreams.info/ncaa-streams-1": {
+      "url": "https://roxiestreams.info/ncaa-streams-1",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -2934,9 +2384,8 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC)",
+        "Stream 1",
         "Stream 2",
-        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3004,11 +2453,17 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Buffalo Sabres vs Ottawa Senators",
-        "Florida Panthers vs Philadelphia Flyers",
-        "Edmonton Oilers vs Montreal Canadiens",
-        "Utah Mammoth vs Colorado Avalanche",
-        "Vancouver Canucks vs San Jose Sharks",
+        "Florida Panthers vs Boston Bruins",
+        "Calgary Flames vs Buffalo Sabres",
+        "New York Rangers vs New Jersey Devils",
+        "Tampa Bay Lightning vs Pittsburgh Penguins",
+        "Carolina Hurricanes vs Columbus Blue Jackets",
+        "Los Angeles Kings vs Detroit Red Wings",
+        "Winnipeg Jets vs St. Louis Blues",
+        "Seattle Kraken vs Nashville Predators",
+        "Toronto Maple Leafs vs Minnesota Wild",
+        "New York Islanders vs Utah Mammoth",
+        "Washington Capitals vs Dallas Stars",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -3053,24 +2508,48 @@
           "url": "https://roxiestreams.info/multiview"
         },
         {
-          "label": "Buffalo Sabres vs Ottawa Senators",
+          "label": "Florida Panthers vs Boston Bruins",
           "url": "https://roxiestreams.info/nhl-streams-1"
         },
         {
-          "label": "Florida Panthers vs Philadelphia Flyers",
+          "label": "Calgary Flames vs Buffalo Sabres",
           "url": "https://roxiestreams.info/nhl-streams-2"
         },
         {
-          "label": "Edmonton Oilers vs Montreal Canadiens",
+          "label": "New York Rangers vs New Jersey Devils",
           "url": "https://roxiestreams.info/nhl-streams-3"
         },
         {
-          "label": "Utah Mammoth vs Colorado Avalanche",
+          "label": "Tampa Bay Lightning vs Pittsburgh Penguins",
           "url": "https://roxiestreams.info/nhl-streams-4"
         },
         {
-          "label": "Vancouver Canucks vs San Jose Sharks",
+          "label": "Carolina Hurricanes vs Columbus Blue Jackets",
           "url": "https://roxiestreams.info/nhl-streams-5"
+        },
+        {
+          "label": "Los Angeles Kings vs Detroit Red Wings",
+          "url": "https://roxiestreams.info/nhl-streams-6"
+        },
+        {
+          "label": "Winnipeg Jets vs St. Louis Blues",
+          "url": "https://roxiestreams.info/nhl-streams-7"
+        },
+        {
+          "label": "Seattle Kraken vs Nashville Predators",
+          "url": "https://roxiestreams.info/nhl-streams-8"
+        },
+        {
+          "label": "Toronto Maple Leafs vs Minnesota Wild",
+          "url": "https://roxiestreams.info/nhl-streams-9"
+        },
+        {
+          "label": "New York Islanders vs Utah Mammoth",
+          "url": "https://roxiestreams.info/nhl-streams-10"
+        },
+        {
+          "label": "Washington Capitals vs Dallas Stars",
+          "url": "https://roxiestreams.info/nhl-streams-11"
         },
         {
           "label": "Stream Request (Discord)",
@@ -3080,6 +2559,138 @@
     },
     "https://roxiestreams.info/nhl-streams-1": {
       "url": "https://roxiestreams.info/nhl-streams-1",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/nhl-streams-10": {
+      "url": "https://roxiestreams.info/nhl-streams-10",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/nhl-streams-11": {
+      "url": "https://roxiestreams.info/nhl-streams-11",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -3408,12 +3019,10 @@
         }
       ]
     },
-    "https://roxiestreams.info/fighting": {
-      "url": "https://roxiestreams.info/fighting",
+    "https://roxiestreams.info/nhl-streams-6": {
+      "url": "https://roxiestreams.info/nhl-streams-6",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [
-        "Upcoming Fighting Events"
-      ],
+      "headings": [],
       "controls": [
         "RoxieStreams",
         "Soccer",
@@ -3425,8 +3034,8 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "WWE RAW (Double Header)",
-        "WWE RAW (Double Header)",
+        "Stream 1",
+        "Switch to Chatango",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -3471,11 +3080,272 @@
           "url": "https://roxiestreams.info/multiview"
         },
         {
-          "label": "WWE RAW (Double Header)",
-          "url": "https://roxiestreams.info/wwe-streams"
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/nhl-streams-7": {
+      "url": "https://roxiestreams.info/nhl-streams-7",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
         },
         {
-          "label": "WWE RAW (Double Header)",
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/nhl-streams-8": {
+      "url": "https://roxiestreams.info/nhl-streams-8",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/nhl-streams-9": {
+      "url": "https://roxiestreams.info/nhl-streams-9",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/fighting": {
+      "url": "https://roxiestreams.info/fighting",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [
+        "Upcoming Fighting Events"
+      ],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "WWE NXT",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "WWE NXT",
           "url": "https://roxiestreams.info/wwe-streams"
         },
         {
@@ -3756,6 +3626,72 @@
           "url": "https://roxiestreams.info/multiview"
         }
       ]
+    },
+    "https://roxiestreams.info/darts": {
+      "url": "https://roxiestreams.info/darts",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
     }
   },
   "sports": {
@@ -3764,19 +3700,21 @@
         "https://roxiestreams.info/soccer",
         "https://roxiestreams.info/soccer-streams-1",
         "https://roxiestreams.info/soccer-streams-2",
+        "https://roxiestreams.info/soccer-streams-7",
+        "https://roxiestreams.info/soccer-streams-3",
         "https://roxiestreams.info/soccer-streams-4",
         "https://roxiestreams.info/soccer-streams-5",
-        "https://roxiestreams.info/soccer-streams-3"
+        "https://roxiestreams.info/soccer-streams-6"
       ],
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/beines.m3u8",
+          "url": "https://tedesco.shadow-ran.online/fs2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "tedesco",
-          "path": "beines.m3u8",
+          "path": "fs2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-1",
             "Origin": "https://roxiestreams.info",
@@ -3785,44 +3723,21 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Benfica vs Sporting Braga",
+          "event_title": "Al-Ahli vs Al Ittifaq",
           "matchup": {
-            "home": "Benfica",
-            "away": "Sporting Braga"
+            "home": "Al-Ahli",
+            "away": "Al Ittifaq"
           },
-          "display_name": "Benfica vs Sporting Braga - Stream 1"
+          "display_name": "Al-Ahli vs Al Ittifaq - Stream 1"
         },
         {
-          "label": "Stream 2 (EN)",
-          "url": "https://tedesco.shadow-ran.online/bein.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "bein.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Benfica vs Sporting Braga",
-          "matchup": {
-            "home": "Benfica",
-            "away": "Sporting Braga"
-          },
-          "display_name": "Benfica vs Sporting Braga - Stream 2 (EN)"
-        },
-        {
-          "label": "beines.m3u8",
-          "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+          "label": "fs2.m3u8",
+          "url": "https://daffodil.shadow-ran.online/fs2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "beines.m3u8",
+          "path": "fs2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-1",
             "Origin": "https://roxiestreams.info",
@@ -3831,182 +3746,251 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Benfica vs Sporting Braga",
+          "event_title": "Al-Ahli vs Al Ittifaq",
           "matchup": {
-            "home": "Benfica",
-            "away": "Sporting Braga"
+            "home": "Al-Ahli",
+            "away": "Al Ittifaq"
           },
-          "display_name": "Benfica vs Sporting Braga - beines.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://tedesco.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-2",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Atalanta vs Genoa",
-          "matchup": {
-            "home": "Atalanta",
-            "away": "Genoa"
-          },
-          "display_name": "Atalanta vs Genoa - Stream 2"
-        },
-        {
-          "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "beinhk.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-2",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Atalanta vs Genoa",
-          "matchup": {
-            "home": "Atalanta",
-            "away": "Genoa"
-          },
-          "display_name": "Atalanta vs Genoa - Stream 3"
-        },
-        {
-          "label": "golazo.m3u8",
-          "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-2",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Atalanta vs Genoa",
-          "matchup": {
-            "home": "Atalanta",
-            "away": "Genoa"
-          },
-          "display_name": "Atalanta vs Genoa - golazo.m3u8"
+          "display_name": "Al-Ahli vs Al Ittifaq - fs2.m3u8"
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/dep.m3u8",
+          "url": "https://tedesco.shadow-ran.online/prem1.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "source_page": "https://roxiestreams.info/soccer-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "dep.m3u8",
+          "subdomain": "tedesco",
+          "path": "prem1.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Referer": "https://roxiestreams.info/soccer-streams-2",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Espanyol vs Celta De Vigo",
+          "event_title": "Zamora vs Real Betis",
           "matchup": {
-            "home": "Espanyol",
-            "away": "Celta De Vigo"
+            "home": "Zamora",
+            "away": "Real Betis"
           },
-          "display_name": "Espanyol vs Celta De Vigo - Stream 1"
+          "display_name": "Zamora vs Real Betis - Stream 1"
         },
         {
-          "label": "dep.m3u8",
-          "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+          "label": "prem1.m3u8",
+          "url": "https://daffodil.shadow-ran.online/prem1.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "source_page": "https://roxiestreams.info/soccer-streams-2",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "dep.m3u8",
+          "path": "prem1.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Referer": "https://roxiestreams.info/soccer-streams-2",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Espanyol vs Celta De Vigo",
+          "event_title": "Zamora vs Real Betis",
           "matchup": {
-            "home": "Espanyol",
-            "away": "Celta De Vigo"
+            "home": "Zamora",
+            "away": "Real Betis"
           },
-          "display_name": "Espanyol vs Celta De Vigo - dep.m3u8"
+          "display_name": "Zamora vs Real Betis - prem1.m3u8"
         },
         {
           "label": "Stream 2",
           "url": "https://admin2.shadow-ran.online/main.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
           "path": "main.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-5",
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Hull City vs Tottenham Hotspur",
+          "event_title": "Manchester City vs Bradford",
           "matchup": {
-            "home": "Hull City",
-            "away": "Tottenham Hotspur"
+            "home": "Manchester City",
+            "away": "Bradford"
           },
-          "display_name": "Hull City vs Tottenham Hotspur - Stream 2"
+          "display_name": "Manchester City vs Bradford - Stream 2"
         },
         {
           "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/usa.m3u8",
+          "url": "https://tedesco.shadow-ran.online/foot.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "usa.m3u8",
+          "subdomain": "tedesco",
+          "path": "foot.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-5",
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Hull City vs Tottenham Hotspur",
+          "event_title": "Manchester City vs Bradford",
           "matchup": {
-            "home": "Hull City",
-            "away": "Tottenham Hotspur"
+            "home": "Manchester City",
+            "away": "Bradford"
           },
-          "display_name": "Hull City vs Tottenham Hotspur - Stream 3"
+          "display_name": "Manchester City vs Bradford - Stream 3"
         },
         {
           "label": "main.m3u8",
           "url": "https://daffodil.shadow-ran.online/main.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
           "path": "main.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Manchester City vs Bradford",
+          "matchup": {
+            "home": "Manchester City",
+            "away": "Bradford"
+          },
+          "display_name": "Manchester City vs Bradford - main.m3u8"
+        },
+        {
+          "label": "dep.m3u8",
+          "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "dep.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Manchester City vs Bradford",
+          "matchup": {
+            "home": "Manchester City",
+            "away": "Bradford"
+          },
+          "display_name": "Manchester City vs Bradford - dep.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/port.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-3",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "port.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-3",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Colchester United vs Port Vale",
+          "matchup": {
+            "home": "Colchester United",
+            "away": "Port Vale"
+          },
+          "display_name": "Colchester United vs Port Vale - Stream 1"
+        },
+        {
+          "label": "port.m3u8",
+          "url": "https://daffodil.shadow-ran.online/port.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-3",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "port.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-3",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Colchester United vs Port Vale",
+          "matchup": {
+            "home": "Colchester United",
+            "away": "Port Vale"
+          },
+          "display_name": "Colchester United vs Port Vale - port.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/oxford.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "oxford.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Doncaster Rovers vs Oxford",
+          "matchup": {
+            "home": "Doncaster Rovers",
+            "away": "Oxford"
+          },
+          "display_name": "Doncaster Rovers vs Oxford - Stream 1"
+        },
+        {
+          "label": "oxford.m3u8",
+          "url": "https://daffodil.shadow-ran.online/oxford.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "oxford.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Doncaster Rovers vs Oxford",
+          "matchup": {
+            "home": "Doncaster Rovers",
+            "away": "Oxford"
+          },
+          "display_name": "Doncaster Rovers vs Oxford - oxford.m3u8"
+        },
+        {
+          "label": "Stream 2 (ES)",
+          "url": "https://admin2.shadow-ran.online/dep.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "dep.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -4015,12 +3999,81 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Hull City vs Tottenham Hotspur",
+          "event_title": "Barcelona vs Real Zaragoza",
           "matchup": {
-            "home": "Hull City",
-            "away": "Tottenham Hotspur"
+            "home": "Barcelona",
+            "away": "Real Zaragoza"
           },
-          "display_name": "Hull City vs Tottenham Hotspur - main.m3u8"
+          "display_name": "Barcelona vs Real Zaragoza - Stream 2 (ES)"
+        },
+        {
+          "label": "Stream 3 (EN)",
+          "url": "https://admin2.shadow-ran.online/prem.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "prem.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Barcelona vs Real Zaragoza",
+          "matchup": {
+            "home": "Barcelona",
+            "away": "Real Zaragoza"
+          },
+          "display_name": "Barcelona vs Real Zaragoza - Stream 3 (EN)"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://tedesco.shadow-ran.online/cbssn.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "tedesco",
+          "path": "cbssn.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-6",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bologna vs Palermo",
+          "matchup": {
+            "home": "Bologna",
+            "away": "Palermo"
+          },
+          "display_name": "Bologna vs Palermo - Stream 1"
+        },
+        {
+          "label": "cbssn.m3u8",
+          "url": "https://daffodil.shadow-ran.online/cbssn.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "cbssn.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-6",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bologna vs Palermo",
+          "matchup": {
+            "home": "Bologna",
+            "away": "Palermo"
+          },
+          "display_name": "Bologna vs Palermo - cbssn.m3u8"
         }
       ]
     },
@@ -4034,25 +4087,16 @@
       "pages": [
         "https://roxiestreams.info/nba",
         "https://roxiestreams.info/nba-streams-1",
-        "https://roxiestreams.info/nba-streams-10",
-        "https://roxiestreams.info/nba-streams-11",
-        "https://roxiestreams.info/nba-streams-2",
-        "https://roxiestreams.info/nba-streams-3",
-        "https://roxiestreams.info/nba-streams-4",
-        "https://roxiestreams.info/nba-streams-5",
-        "https://roxiestreams.info/nba-streams-6",
-        "https://roxiestreams.info/nba-streams-7",
-        "https://roxiestreams.info/nba-streams-8",
-        "https://roxiestreams.info/nba-streams-9"
+        "https://roxiestreams.info/nba-streams-2"
       ],
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba.m3u8",
+          "url": "https://tedesco.shadow-ran.online/nba.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nba-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "tedesco",
           "path": "nba.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nba-streams-1",
@@ -4062,12 +4106,12 @@
           },
           "drm_keys": null,
           "sport": "nba",
-          "event_title": "Toronto Raptors vs Charlotte Hornets",
+          "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
           "matchup": {
-            "home": "Toronto Raptors",
-            "away": "Charlotte Hornets"
+            "home": "San Antonio Spurs",
+            "away": "Cleveland Cavaliers"
           },
-          "display_name": "Toronto Raptors vs Charlotte Hornets - Stream 1"
+          "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
         },
         {
           "label": "nba.m3u8",
@@ -4085,112 +4129,20 @@
           },
           "drm_keys": null,
           "sport": "nba",
-          "event_title": "Toronto Raptors vs Charlotte Hornets",
+          "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
           "matchup": {
-            "home": "Toronto Raptors",
-            "away": "Charlotte Hornets"
+            "home": "San Antonio Spurs",
+            "away": "Cleveland Cavaliers"
           },
-          "display_name": "Toronto Raptors vs Charlotte Hornets - nba.m3u8"
+          "display_name": "San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8"
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba10.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nba10.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-10",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Minnesota Timberwolves vs Utah Jazz",
-          "matchup": {
-            "home": "Minnesota Timberwolves",
-            "away": "Utah Jazz"
-          },
-          "display_name": "Minnesota Timberwolves vs Utah Jazz - Stream 1"
-        },
-        {
-          "label": "nba10.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba10.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba10.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-10",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Minnesota Timberwolves vs Utah Jazz",
-          "matchup": {
-            "home": "Minnesota Timberwolves",
-            "away": "Utah Jazz"
-          },
-          "display_name": "Minnesota Timberwolves vs Utah Jazz - nba10.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba11.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-11",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nba11.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-11",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "New Orleans Pelicans vs Los Angeles Lakers",
-          "matchup": {
-            "home": "New Orleans Pelicans",
-            "away": "Los Angeles Lakers"
-          },
-          "display_name": "New Orleans Pelicans vs Los Angeles Lakers - Stream 1"
-        },
-        {
-          "label": "nba11.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba11.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-11",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba11.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-11",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "New Orleans Pelicans vs Los Angeles Lakers",
-          "matchup": {
-            "home": "New Orleans Pelicans",
-            "away": "Los Angeles Lakers"
-          },
-          "display_name": "New Orleans Pelicans vs Los Angeles Lakers - nba11.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba2.m3u8",
+          "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nba-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "tedesco",
           "path": "nba2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nba-streams-2",
@@ -4200,12 +4152,12 @@
           },
           "drm_keys": null,
           "sport": "nba",
-          "event_title": "Brooklyn Nets vs Detroit Pistons",
+          "event_title": "Denver Nuggets vs Portland Trail Blazers",
           "matchup": {
-            "home": "Brooklyn Nets",
-            "away": "Detroit Pistons"
+            "home": "Denver Nuggets",
+            "away": "Portland Trail Blazers"
           },
-          "display_name": "Brooklyn Nets vs Detroit Pistons - Stream 1"
+          "display_name": "Denver Nuggets vs Portland Trail Blazers - Stream 1"
         },
         {
           "label": "nba2.m3u8",
@@ -4223,411 +4175,89 @@
           },
           "drm_keys": null,
           "sport": "nba",
-          "event_title": "Brooklyn Nets vs Detroit Pistons",
+          "event_title": "Denver Nuggets vs Portland Trail Blazers",
           "matchup": {
-            "home": "Brooklyn Nets",
-            "away": "Detroit Pistons"
+            "home": "Denver Nuggets",
+            "away": "Portland Trail Blazers"
           },
-          "display_name": "Brooklyn Nets vs Detroit Pistons - nba2.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/nba3.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "nba3.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Philadelphia 76ers vs Orlando Magic",
-          "matchup": {
-            "home": "Philadelphia 76ers",
-            "away": "Orlando Magic"
-          },
-          "display_name": "Philadelphia 76ers vs Orlando Magic - Stream 1"
-        },
-        {
-          "label": "nba3.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba3.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba3.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Philadelphia 76ers vs Orlando Magic",
-          "matchup": {
-            "home": "Philadelphia 76ers",
-            "away": "Orlando Magic"
-          },
-          "display_name": "Philadelphia 76ers vs Orlando Magic - nba3.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/nba4.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "nba4.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Washington Wizards vs Boston Celtics",
-          "matchup": {
-            "home": "Washington Wizards",
-            "away": "Boston Celtics"
-          },
-          "display_name": "Washington Wizards vs Boston Celtics - Stream 1"
-        },
-        {
-          "label": "nba4.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba4.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Washington Wizards vs Boston Celtics",
-          "matchup": {
-            "home": "Washington Wizards",
-            "away": "Boston Celtics"
-          },
-          "display_name": "Washington Wizards vs Boston Celtics - nba4.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba5.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-5",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nba5.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-5",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Miami Heat vs Chicago Bulls",
-          "matchup": {
-            "home": "Miami Heat",
-            "away": "Chicago Bulls"
-          },
-          "display_name": "Miami Heat vs Chicago Bulls - Stream 1"
-        },
-        {
-          "label": "nba5.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba5.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-5",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba5.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-5",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Miami Heat vs Chicago Bulls",
-          "matchup": {
-            "home": "Miami Heat",
-            "away": "Chicago Bulls"
-          },
-          "display_name": "Miami Heat vs Chicago Bulls - nba5.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba6.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nba6.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Milwaukee Bucks vs Dallas Mavericks",
-          "matchup": {
-            "home": "Milwaukee Bucks",
-            "away": "Dallas Mavericks"
-          },
-          "display_name": "Milwaukee Bucks vs Dallas Mavericks - Stream 1"
-        },
-        {
-          "label": "nba6.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba6.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba6.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Milwaukee Bucks vs Dallas Mavericks",
-          "matchup": {
-            "home": "Milwaukee Bucks",
-            "away": "Dallas Mavericks"
-          },
-          "display_name": "Milwaukee Bucks vs Dallas Mavericks - nba6.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba7.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nba7.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Golden State Warriors vs Memphis Grizzlies",
-          "matchup": {
-            "home": "Golden State Warriors",
-            "away": "Memphis Grizzlies"
-          },
-          "display_name": "Golden State Warriors vs Memphis Grizzlies - Stream 1"
-        },
-        {
-          "label": "nba7.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba7.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba7.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Golden State Warriors vs Memphis Grizzlies",
-          "matchup": {
-            "home": "Golden State Warriors",
-            "away": "Memphis Grizzlies"
-          },
-          "display_name": "Golden State Warriors vs Memphis Grizzlies - nba7.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/nba8.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-8",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "nba8.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-8",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "New York Knicks vs Houston Rockets",
-          "matchup": {
-            "home": "New York Knicks",
-            "away": "Houston Rockets"
-          },
-          "display_name": "New York Knicks vs Houston Rockets - Stream 1"
-        },
-        {
-          "label": "nba8.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba8.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-8",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba8.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-8",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "New York Knicks vs Houston Rockets",
-          "matchup": {
-            "home": "New York Knicks",
-            "away": "Houston Rockets"
-          },
-          "display_name": "New York Knicks vs Houston Rockets - nba8.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://temp.shadow-ran.online/nba9.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-9",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp",
-          "path": "nba9.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-9",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Atlanta Hawks vs Phoenix Suns",
-          "matchup": {
-            "home": "Atlanta Hawks",
-            "away": "Phoenix Suns"
-          },
-          "display_name": "Atlanta Hawks vs Phoenix Suns - Stream 1"
-        },
-        {
-          "label": "nba9.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba9.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-9",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba9.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-9",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Atlanta Hawks vs Phoenix Suns",
-          "matchup": {
-            "home": "Atlanta Hawks",
-            "away": "Phoenix Suns"
-          },
-          "display_name": "Atlanta Hawks vs Phoenix Suns - nba9.m3u8"
+          "display_name": "Denver Nuggets vs Portland Trail Blazers - nba2.m3u8"
         }
       ]
     },
     "nfl": {
       "pages": [
         "https://roxiestreams.info/nfl",
-        "https://roxiestreams.info/nfl-streams-1"
+        "https://roxiestreams.info/ncaa-streams-1"
       ],
       "streams": [
         {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/nfl.m3u8",
+          "label": "Stream 1",
+          "url": "https://tedesco.shadow-ran.online/ncaa.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-1",
+          "source_page": "https://roxiestreams.info/ncaa-streams-1",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "tedesco",
+          "path": "ncaa.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ncaa-streams-1",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nfl",
+          "event_title": "Buffalo vs North Texas",
+          "matchup": {
+            "home": "Buffalo",
+            "away": "North Texas"
+          },
+          "display_name": "Buffalo vs North Texas - Stream 1"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ncaa-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "nfl.m3u8",
+          "path": "ncaa.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-1",
+            "Referer": "https://roxiestreams.info/ncaa-streams-1",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
+          "event_title": "Buffalo vs North Texas",
           "matchup": {
-            "home": "Pittsburgh Steelers",
-            "away": "Jacksonville Jaguars"
+            "home": "Buffalo",
+            "away": "North Texas"
           },
-          "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - Stream 2"
+          "display_name": "Buffalo vs North Texas - Stream 2"
         },
         {
-          "label": "Stream 3",
-          "url": "https://temp2.shadow-ran.online/nfl.m3u8",
+          "label": "ncaa.m3u8",
+          "url": "https://daffodil.shadow-ran.online/ncaa.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp2",
-          "path": "nfl.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
-          "matchup": {
-            "home": "Pittsburgh Steelers",
-            "away": "Jacksonville Jaguars"
-          },
-          "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - Stream 3"
-        },
-        {
-          "label": "nfl.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nfl.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-1",
+          "source_page": "https://roxiestreams.info/ncaa-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "nfl.m3u8",
+          "path": "ncaa.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-1",
+            "Referer": "https://roxiestreams.info/ncaa-streams-1",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Pittsburgh Steelers vs Jacksonville Jaguars",
+          "event_title": "Buffalo vs North Texas",
           "matchup": {
-            "home": "Pittsburgh Steelers",
-            "away": "Jacksonville Jaguars"
+            "home": "Buffalo",
+            "away": "North Texas"
           },
-          "display_name": "Pittsburgh Steelers vs Jacksonville Jaguars - nfl.m3u8"
+          "display_name": "Buffalo vs North Texas - ncaa.m3u8"
         }
       ]
     },
@@ -4635,10 +4265,16 @@
       "pages": [
         "https://roxiestreams.info/nhl",
         "https://roxiestreams.info/nhl-streams-1",
+        "https://roxiestreams.info/nhl-streams-10",
+        "https://roxiestreams.info/nhl-streams-11",
         "https://roxiestreams.info/nhl-streams-2",
         "https://roxiestreams.info/nhl-streams-3",
         "https://roxiestreams.info/nhl-streams-4",
-        "https://roxiestreams.info/nhl-streams-5"
+        "https://roxiestreams.info/nhl-streams-5",
+        "https://roxiestreams.info/nhl-streams-6",
+        "https://roxiestreams.info/nhl-streams-7",
+        "https://roxiestreams.info/nhl-streams-8",
+        "https://roxiestreams.info/nhl-streams-9"
       ],
       "streams": [
         {
@@ -4657,12 +4293,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Buffalo Sabres vs Ottawa Senators",
+          "event_title": "Florida Panthers vs Boston Bruins",
           "matchup": {
-            "home": "Buffalo Sabres",
-            "away": "Ottawa Senators"
+            "home": "Florida Panthers",
+            "away": "Boston Bruins"
           },
-          "display_name": "Buffalo Sabres vs Ottawa Senators - Stream 1"
+          "display_name": "Florida Panthers vs Boston Bruins - Stream 1"
         },
         {
           "label": "nhl.m3u8",
@@ -4680,20 +4316,60 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Buffalo Sabres vs Ottawa Senators",
+          "event_title": "Florida Panthers vs Boston Bruins",
           "matchup": {
-            "home": "Buffalo Sabres",
-            "away": "Ottawa Senators"
+            "home": "Florida Panthers",
+            "away": "Boston Bruins"
           },
-          "display_name": "Buffalo Sabres vs Ottawa Senators - nhl.m3u8"
+          "display_name": "Florida Panthers vs Boston Bruins - nhl.m3u8"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://admin2.formaturamaxi.com.br/nhl10.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-10",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-10",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "New York Islanders vs Utah Mammoth",
+          "matchup": {
+            "home": "New York Islanders",
+            "away": "Utah Mammoth"
+          },
+          "display_name": "New York Islanders vs Utah Mammoth"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://admin2.formaturamaxi.com.br/nhl11.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-11",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-11",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Washington Capitals vs Dallas Stars",
+          "matchup": {
+            "home": "Washington Capitals",
+            "away": "Dallas Stars"
+          },
+          "display_name": "Washington Capitals vs Dallas Stars"
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
+          "url": "https://tedesco.shadow-ran.online/nhl2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nhl-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "tedesco",
           "path": "nhl2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nhl-streams-2",
@@ -4703,12 +4379,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Florida Panthers vs Philadelphia Flyers",
+          "event_title": "Calgary Flames vs Buffalo Sabres",
           "matchup": {
-            "home": "Florida Panthers",
-            "away": "Philadelphia Flyers"
+            "home": "Calgary Flames",
+            "away": "Buffalo Sabres"
           },
-          "display_name": "Florida Panthers vs Philadelphia Flyers - Stream 1"
+          "display_name": "Calgary Flames vs Buffalo Sabres - Stream 1"
         },
         {
           "label": "nhl2.m3u8",
@@ -4726,12 +4402,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Florida Panthers vs Philadelphia Flyers",
+          "event_title": "Calgary Flames vs Buffalo Sabres",
           "matchup": {
-            "home": "Florida Panthers",
-            "away": "Philadelphia Flyers"
+            "home": "Calgary Flames",
+            "away": "Buffalo Sabres"
           },
-          "display_name": "Florida Panthers vs Philadelphia Flyers - nhl2.m3u8"
+          "display_name": "Calgary Flames vs Buffalo Sabres - nhl2.m3u8"
         },
         {
           "label": "Stream 1",
@@ -4749,12 +4425,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Edmonton Oilers vs Montreal Canadiens",
+          "event_title": "New York Rangers vs New Jersey Devils",
           "matchup": {
-            "home": "Edmonton Oilers",
-            "away": "Montreal Canadiens"
+            "home": "New York Rangers",
+            "away": "New Jersey Devils"
           },
-          "display_name": "Edmonton Oilers vs Montreal Canadiens - Stream 1"
+          "display_name": "New York Rangers vs New Jersey Devils - Stream 1"
         },
         {
           "label": "nhl3.m3u8",
@@ -4772,12 +4448,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Edmonton Oilers vs Montreal Canadiens",
+          "event_title": "New York Rangers vs New Jersey Devils",
           "matchup": {
-            "home": "Edmonton Oilers",
-            "away": "Montreal Canadiens"
+            "home": "New York Rangers",
+            "away": "New Jersey Devils"
           },
-          "display_name": "Edmonton Oilers vs Montreal Canadiens - nhl3.m3u8"
+          "display_name": "New York Rangers vs New Jersey Devils - nhl3.m3u8"
         },
         {
           "label": "Stream 1",
@@ -4795,12 +4471,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Colorado Avalanche",
+          "event_title": "Tampa Bay Lightning vs Pittsburgh Penguins",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Colorado Avalanche"
+            "home": "Tampa Bay Lightning",
+            "away": "Pittsburgh Penguins"
           },
-          "display_name": "Utah Mammoth vs Colorado Avalanche - Stream 1"
+          "display_name": "Tampa Bay Lightning vs Pittsburgh Penguins - Stream 1"
         },
         {
           "label": "nhl4.m3u8",
@@ -4818,18 +4494,21 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Colorado Avalanche",
+          "event_title": "Tampa Bay Lightning vs Pittsburgh Penguins",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Colorado Avalanche"
+            "home": "Tampa Bay Lightning",
+            "away": "Pittsburgh Penguins"
           },
-          "display_name": "Utah Mammoth vs Colorado Avalanche - nhl4.m3u8"
+          "display_name": "Tampa Bay Lightning vs Pittsburgh Penguins - nhl4.m3u8"
         },
         {
-          "label": "Direct Link",
-          "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/nhl5.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nhl-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "nhl5.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nhl-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -4838,12 +4517,167 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Vancouver Canucks vs San Jose Sharks",
+          "event_title": "Carolina Hurricanes vs Columbus Blue Jackets",
           "matchup": {
-            "home": "Vancouver Canucks",
-            "away": "San Jose Sharks"
+            "home": "Carolina Hurricanes",
+            "away": "Columbus Blue Jackets"
           },
-          "display_name": "Vancouver Canucks vs San Jose Sharks"
+          "display_name": "Carolina Hurricanes vs Columbus Blue Jackets - Stream 1"
+        },
+        {
+          "label": "nhl5.m3u8",
+          "url": "https://daffodil.shadow-ran.online/nhl5.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "nhl5.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Carolina Hurricanes vs Columbus Blue Jackets",
+          "matchup": {
+            "home": "Carolina Hurricanes",
+            "away": "Columbus Blue Jackets"
+          },
+          "display_name": "Carolina Hurricanes vs Columbus Blue Jackets - nhl5.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "nhl6.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-6",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Los Angeles Kings vs Detroit Red Wings",
+          "matchup": {
+            "home": "Los Angeles Kings",
+            "away": "Detroit Red Wings"
+          },
+          "display_name": "Los Angeles Kings vs Detroit Red Wings - Stream 1"
+        },
+        {
+          "label": "nhl6.m3u8",
+          "url": "https://daffodil.shadow-ran.online/nhl6.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "nhl6.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-6",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Los Angeles Kings vs Detroit Red Wings",
+          "matchup": {
+            "home": "Los Angeles Kings",
+            "away": "Detroit Red Wings"
+          },
+          "display_name": "Los Angeles Kings vs Detroit Red Wings - nhl6.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/nhl7.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "nhl7.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Winnipeg Jets vs St. Louis Blues",
+          "matchup": {
+            "home": "Winnipeg Jets",
+            "away": "St. Louis Blues"
+          },
+          "display_name": "Winnipeg Jets vs St. Louis Blues - Stream 1"
+        },
+        {
+          "label": "nhl7.m3u8",
+          "url": "https://daffodil.shadow-ran.online/nhl7.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "nhl7.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Winnipeg Jets vs St. Louis Blues",
+          "matchup": {
+            "home": "Winnipeg Jets",
+            "away": "St. Louis Blues"
+          },
+          "display_name": "Winnipeg Jets vs St. Louis Blues - nhl7.m3u8"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-8",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Seattle Kraken vs Nashville Predators",
+          "matchup": {
+            "home": "Seattle Kraken",
+            "away": "Nashville Predators"
+          },
+          "display_name": "Seattle Kraken vs Nashville Predators"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nhl-streams-9",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nhl-streams-9",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nhl",
+          "event_title": "Toronto Maple Leafs vs Minnesota Wild",
+          "matchup": {
+            "home": "Toronto Maple Leafs",
+            "away": "Minnesota Wild"
+          },
+          "display_name": "Toronto Maple Leafs vs Minnesota Wild"
         }
       ]
     },
@@ -4869,17 +4703,17 @@
           },
           "drm_keys": null,
           "sport": "fighting",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - Stream 1"
+          "display_name": "WWE NXT - Stream 1"
         },
         {
           "label": "Stream 2",
-          "url": "https://tedesco.shadow-ran.online/wwe.m3u8",
+          "url": "https://admin.shadow-ran.online/wwe.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/wwe-streams",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
+          "subdomain": "admin",
           "path": "wwe.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/wwe-streams",
@@ -4889,9 +4723,9 @@
           },
           "drm_keys": null,
           "sport": "fighting",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - Stream 2"
+          "display_name": "WWE NXT - Stream 2"
         },
         {
           "label": "wwe.m3u8",
@@ -4909,9 +4743,9 @@
           },
           "drm_keys": null,
           "sport": "fighting",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - wwe.m3u8"
+          "display_name": "WWE NXT - wwe.m3u8"
         }
       ]
     },
@@ -4974,6 +4808,53 @@
       ],
       "streams": []
     },
+    "darts": {
+      "pages": [
+        "https://roxiestreams.info/darts"
+      ],
+      "streams": [
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/darts.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/darts",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "darts.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/darts",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "darts",
+          "event_title": "World Darts - Day 5",
+          "matchup": null,
+          "display_name": "World Darts - Day 5 - Stream 1"
+        },
+        {
+          "label": "darts.m3u8",
+          "url": "https://daffodil.shadow-ran.online/darts.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/darts",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "darts.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/darts",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "darts",
+          "event_title": "World Darts - Day 5",
+          "matchup": null,
+          "display_name": "World Darts - Day 5 - darts.m3u8"
+        }
+      ]
+    },
     "wwe": {
       "pages": [
         "https://roxiestreams.info/wwe-streams"
@@ -4995,17 +4876,17 @@
           },
           "drm_keys": null,
           "sport": "wwe",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - Stream 1"
+          "display_name": "WWE NXT - Stream 1"
         },
         {
           "label": "Stream 2",
-          "url": "https://tedesco.shadow-ran.online/wwe.m3u8",
+          "url": "https://admin.shadow-ran.online/wwe.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/wwe-streams",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
+          "subdomain": "admin",
           "path": "wwe.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/wwe-streams",
@@ -5015,9 +4896,9 @@
           },
           "drm_keys": null,
           "sport": "wwe",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - Stream 2"
+          "display_name": "WWE NXT - Stream 2"
         },
         {
           "label": "wwe.m3u8",
@@ -5035,14 +4916,14 @@
           },
           "drm_keys": null,
           "sport": "wwe",
-          "event_title": "WWE RAW (Double Header)",
+          "event_title": "WWE NXT",
           "matchup": null,
-          "display_name": "WWE RAW (Double Header) - wwe.m3u8"
+          "display_name": "WWE NXT - wwe.m3u8"
         }
       ]
     }
   },
-  "stream_count": 53,
+  "stream_count": 51,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
