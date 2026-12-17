@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T18:47:17+00:00",
+  "scraped_at": "2026-12-17T22:37:50+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -1458,9 +1458,12 @@
     ],
     "fighting": [
       {
-        "title": "TNA",
+        "title": "East vs West XXVIII",
         "sport": "fighting",
-        "matchup": null,
+        "matchup": {
+          "home": "East",
+          "away": "West XXVIII"
+        },
         "page": "https://roxiestreams.info/ppv-streams-1",
         "streams": [
           {
@@ -1479,9 +1482,12 @@
             },
             "drm_keys": null,
             "sport": "fighting",
-            "event_title": "TNA",
-            "matchup": null,
-            "display_name": "TNA - Stream 1"
+            "event_title": "East vs West XXVIII",
+            "matchup": {
+              "home": "East",
+              "away": "West XXVIII"
+            },
+            "display_name": "East vs West XXVIII - Stream 1"
           },
           {
             "label": "ppv.m3u8",
@@ -1499,9 +1505,12 @@
             },
             "drm_keys": null,
             "sport": "fighting",
-            "event_title": "TNA",
-            "matchup": null,
-            "display_name": "TNA - ppv.m3u8"
+            "event_title": "East vs West XXVIII",
+            "matchup": {
+              "home": "East",
+              "away": "West XXVIII"
+            },
+            "display_name": "East vs West XXVIII - ppv.m3u8"
           }
         ]
       },
@@ -3683,6 +3692,7 @@
         "MultiView",
         "TNA",
         "WWE Smackdown",
+        "East vs West XXVIII",
         "AEW: Worlds End",
         "Stream Request (Discord)"
       ],
@@ -3734,6 +3744,10 @@
         {
           "label": "WWE Smackdown",
           "url": "https://roxiestreams.info/wwe-streams"
+        },
+        {
+          "label": "East vs West XXVIII",
+          "url": "https://roxiestreams.info/ppv-streams-1"
         },
         {
           "label": "AEW: Worlds End",
@@ -5398,9 +5412,12 @@
           },
           "drm_keys": null,
           "sport": "fighting",
-          "event_title": "TNA",
-          "matchup": null,
-          "display_name": "TNA - Stream 1"
+          "event_title": "East vs West XXVIII",
+          "matchup": {
+            "home": "East",
+            "away": "West XXVIII"
+          },
+          "display_name": "East vs West XXVIII - Stream 1"
         },
         {
           "label": "ppv.m3u8",
@@ -5418,9 +5435,12 @@
           },
           "drm_keys": null,
           "sport": "fighting",
-          "event_title": "TNA",
-          "matchup": null,
-          "display_name": "TNA - ppv.m3u8"
+          "event_title": "East vs West XXVIII",
+          "matchup": {
+            "home": "East",
+            "away": "West XXVIII"
+          },
+          "display_name": "East vs West XXVIII - ppv.m3u8"
         },
         {
           "label": "Stream 1",
