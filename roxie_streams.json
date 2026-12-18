@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T22:37:50+00:00",
+  "scraped_at": "2026-12-18T01:48:21+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -757,29 +757,6 @@
             "display_name": "Portland Trail Blazers vs Indiana Pacers - Stream 1"
           },
           {
-            "label": "Stream 2",
-            "url": "https://admin.shadow-ran.online/nba.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "nba.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Portland Trail Blazers vs Indiana Pacers",
-            "matchup": {
-              "home": "Portland Trail Blazers",
-              "away": "Indiana Pacers"
-            },
-            "display_name": "Portland Trail Blazers vs Indiana Pacers - Stream 2"
-          },
-          {
             "label": "nba.m3u8",
             "url": "https://daffodil.shadow-ran.online/nba.m3u8",
             "type": "m3u8",
@@ -815,11 +792,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
+            "url": "https://admin2.shadow-ran.online/nba2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nba-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
+            "subdomain": "admin2",
             "path": "nba2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nba-streams-2",
@@ -954,29 +931,6 @@
           },
           {
             "label": "Stream 3",
-            "url": "https://tedesco.shadow-ran.online/nfl.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "nfl.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "San Francisco 49ers vs Los Angeles Chargers",
-            "matchup": {
-              "home": "San Francisco 49ers",
-              "away": "Los Angeles Chargers"
-            },
-            "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 3"
-          },
-          {
-            "label": "Stream 4",
             "url": "https://admin2.shadow-ran.online/nflalt.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-1",
@@ -996,7 +950,7 @@
               "home": "San Francisco 49ers",
               "away": "Los Angeles Chargers"
             },
-            "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 4"
+            "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 3"
           },
           {
             "label": "nfl.m3u8",
@@ -2721,7 +2675,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2988,7 +2941,6 @@
         "Stream 1 (PC)",
         "Stream 2",
         "Stream 3",
-        "Stream 4",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -4793,29 +4745,6 @@
           "display_name": "Portland Trail Blazers vs Indiana Pacers - Stream 1"
         },
         {
-          "label": "Stream 2",
-          "url": "https://admin.shadow-ran.online/nba.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "nba.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Portland Trail Blazers vs Indiana Pacers",
-          "matchup": {
-            "home": "Portland Trail Blazers",
-            "away": "Indiana Pacers"
-          },
-          "display_name": "Portland Trail Blazers vs Indiana Pacers - Stream 2"
-        },
-        {
           "label": "nba.m3u8",
           "url": "https://daffodil.shadow-ran.online/nba.m3u8",
           "type": "m3u8",
@@ -4840,11 +4769,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
+          "url": "https://admin2.shadow-ran.online/nba2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nba-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
+          "subdomain": "admin2",
           "path": "nba2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nba-streams-2",
@@ -4963,29 +4892,6 @@
         },
         {
           "label": "Stream 3",
-          "url": "https://tedesco.shadow-ran.online/nfl.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "nfl.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "San Francisco 49ers vs Los Angeles Chargers",
-          "matchup": {
-            "home": "San Francisco 49ers",
-            "away": "Los Angeles Chargers"
-          },
-          "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 3"
-        },
-        {
-          "label": "Stream 4",
           "url": "https://admin2.shadow-ran.online/nflalt.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-1",
@@ -5005,7 +4911,7 @@
             "home": "San Francisco 49ers",
             "away": "Los Angeles Chargers"
           },
-          "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 4"
+          "display_name": "San Francisco 49ers vs Los Angeles Chargers - Stream 3"
         },
         {
           "label": "nfl.m3u8",
@@ -5609,7 +5515,7 @@
       ]
     }
   },
-  "stream_count": 60,
+  "stream_count": 58,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
