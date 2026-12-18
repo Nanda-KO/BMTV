@@ -1,29 +1,24 @@
 {
-  "scraped_at": "2026-12-18T07:38:16+00:00",
+  "scraped_at": "2026-12-18T14:26:05+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
   ],
   "events": [
     {
-      "name": "World Darts - Day 7",
+      "name": "World Darts - Day 8",
       "page": "https://roxiestreams.info/darts",
-      "start_time": "Dec 17, 2026 4:30 AM"
+      "start_time": "Dec 18, 2026 4:30 AM"
     },
     {
-      "name": "UEFA Europa League",
-      "page": "https://roxiestreams.info/soccer",
-      "start_time": "Dec 17, 2026 12:00 PM"
-    },
-    {
-      "name": "Carabao Cup (Quarter Finals)",
-      "page": "https://roxiestreams.info/soccer-streams-7",
-      "start_time": "Dec 17, 2026 12:00 PM"
-    },
-    {
-      "name": "NFL (TNF)",
+      "name": "NCAA Bowls",
       "page": "https://roxiestreams.info/nfl",
-      "start_time": "Dec 17, 2026 4:30 PM"
+      "start_time": "Dec 18, 2026 8:00 AM"
+    },
+    {
+      "name": "MLS Finals",
+      "page": "https://roxiestreams.info/soccer-streams-8",
+      "start_time": "Dec 18, 2026 6:00 PM"
     }
   ],
   "events_by_sport": {
@@ -38,324 +33,73 @@
         "page": "https://roxiestreams.info/soccer-streams-1",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/fsp.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/beines.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "fsp.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "ES Tunis vs Petro De Luanda",
-            "matchup": {
-              "home": "ES Tunis",
-              "away": "Petro De Luanda"
-            },
-            "display_name": "ES Tunis vs Petro De Luanda - Stream 1"
-          },
-          {
-            "label": "fsp.m3u8",
-            "url": "https://daffodil.shadow-ran.online/fsp.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "fsp.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-1",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "ES Tunis vs Petro De Luanda",
-            "matchup": {
-              "home": "ES Tunis",
-              "away": "Petro De Luanda"
-            },
-            "display_name": "ES Tunis vs Petro De Luanda - fsp.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Nice vs Toulouse",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Nice",
-          "away": "Toulouse"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-2",
-        "streams": [
-          {
-            "label": "Stream 2 (ES)",
-            "url": "https://admin.shadow-ran.online/beines.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-2",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "beines.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-2",
+              "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Nice vs Toulouse",
+            "event_title": "ES Tunis vs Petro De Luanda",
             "matchup": {
-              "home": "Nice",
-              "away": "Toulouse"
+              "home": "ES Tunis",
+              "away": "Petro De Luanda"
             },
-            "display_name": "Nice vs Toulouse - Stream 2 (ES)"
+            "display_name": "ES Tunis vs Petro De Luanda - Stream 2"
           },
           {
             "label": "Stream 3 (EN)",
-            "url": "https://admin.shadow-ran.online/bein.m3u8",
+            "url": "https://admin2.shadow-ran.online/bein.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-2",
+            "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "bein.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-2",
+              "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Nice vs Toulouse",
+            "event_title": "ES Tunis vs Petro De Luanda",
             "matchup": {
-              "home": "Nice",
-              "away": "Toulouse"
+              "home": "ES Tunis",
+              "away": "Petro De Luanda"
             },
-            "display_name": "Nice vs Toulouse - Stream 3 (EN)"
+            "display_name": "ES Tunis vs Petro De Luanda - Stream 3 (EN)"
           },
           {
             "label": "beines.m3u8",
             "url": "https://daffodil.shadow-ran.online/beines.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-2",
+            "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
             "path": "beines.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-2",
+              "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Nice vs Toulouse",
+            "event_title": "ES Tunis vs Petro De Luanda",
             "matchup": {
-              "home": "Nice",
-              "away": "Toulouse"
+              "home": "ES Tunis",
+              "away": "Petro De Luanda"
             },
-            "display_name": "Nice vs Toulouse - beines.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "West Bromwich Albion vs Sheffield United",
-        "sport": "soccer",
-        "matchup": {
-          "home": "West Bromwich Albion",
-          "away": "Sheffield United"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-7",
-        "streams": [
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/golazo.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "golazo.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "West Bromwich Albion vs Sheffield United",
-            "matchup": {
-              "home": "West Bromwich Albion",
-              "away": "Sheffield United"
-            },
-            "display_name": "West Bromwich Albion vs Sheffield United - Stream 2"
-          },
-          {
-            "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/main.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "main.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "West Bromwich Albion vs Sheffield United",
-            "matchup": {
-              "home": "West Bromwich Albion",
-              "away": "Sheffield United"
-            },
-            "display_name": "West Bromwich Albion vs Sheffield United - Stream 3"
-          },
-          {
-            "label": "golazo.m3u8",
-            "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "golazo.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "West Bromwich Albion vs Sheffield United",
-            "matchup": {
-              "home": "West Bromwich Albion",
-              "away": "Sheffield United"
-            },
-            "display_name": "West Bromwich Albion vs Sheffield United - golazo.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Lecce vs Internazionale",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Lecce",
-          "away": "Internazionale"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-3",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/monaco.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "monaco.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Lecce vs Internazionale",
-            "matchup": {
-              "home": "Lecce",
-              "away": "Internazionale"
-            },
-            "display_name": "Lecce vs Internazionale - Stream 1"
-          },
-          {
-            "label": "monaco.m3u8",
-            "url": "https://daffodil.shadow-ran.online/monaco.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "monaco.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Lecce vs Internazionale",
-            "matchup": {
-              "home": "Lecce",
-              "away": "Internazionale"
-            },
-            "display_name": "Lecce vs Internazionale - monaco.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Bayern München vs Werder Bremen",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Bayern München",
-          "away": "Werder Bremen"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-4",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/tnt3.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "tnt3.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Bayern München vs Werder Bremen",
-            "matchup": {
-              "home": "Bayern München",
-              "away": "Werder Bremen"
-            },
-            "display_name": "Bayern München vs Werder Bremen - Stream 1"
-          },
-          {
-            "label": "tnt3.m3u8",
-            "url": "https://daffodil.shadow-ran.online/tnt3.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "tnt3.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Bayern München vs Werder Bremen",
-            "matchup": {
-              "home": "Bayern München",
-              "away": "Werder Bremen"
-            },
-            "display_name": "Bayern München vs Werder Bremen - tnt3.m3u8"
+            "display_name": "ES Tunis vs Petro De Luanda - beines.m3u8"
           }
         ]
       },
@@ -366,18 +110,15 @@
           "home": "Stade Bordelais",
           "away": "Lorient"
         },
-        "page": "https://roxiestreams.info/soccer-streams-5",
+        "page": "https://roxiestreams.info/soccer-streams-2",
         "streams": [
           {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/tnt2.m3u8",
+            "label": "Direct Link",
+            "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-5",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "tnt2.m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-2",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Referer": "https://roxiestreams.info/soccer-streams-2",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
@@ -389,110 +130,7 @@
               "home": "Stade Bordelais",
               "away": "Lorient"
             },
-            "display_name": "Stade Bordelais vs Lorient - Stream 2"
-          },
-          {
-            "label": "tnt2.m3u8",
-            "url": "https://daffodil.shadow-ran.online/tnt2.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-5",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "tnt2.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-5",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Stade Bordelais vs Lorient",
-            "matchup": {
-              "home": "Stade Bordelais",
-              "away": "Lorient"
-            },
-            "display_name": "Stade Bordelais vs Lorient - tnt2.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Cambridge United vs Stevenage",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Cambridge United",
-          "away": "Stevenage"
-        },
-        "page": "https://roxiestreams.info/soccer-streams-6",
-        "streams": [
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/tnt.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "tnt.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Cambridge United vs Stevenage",
-            "matchup": {
-              "home": "Cambridge United",
-              "away": "Stevenage"
-            },
-            "display_name": "Cambridge United vs Stevenage - Stream 2"
-          },
-          {
-            "label": "Stream 3",
-            "url": "https://admin.shadow-ran.online/cbssn.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "cbssn.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Cambridge United vs Stevenage",
-            "matchup": {
-              "home": "Cambridge United",
-              "away": "Stevenage"
-            },
-            "display_name": "Cambridge United vs Stevenage - Stream 3"
-          },
-          {
-            "label": "tnt.m3u8",
-            "url": "https://daffodil.shadow-ran.online/tnt.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "tnt.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Cambridge United vs Stevenage",
-            "matchup": {
-              "home": "Cambridge United",
-              "away": "Stevenage"
-            },
-            "display_name": "Cambridge United vs Stevenage - tnt.m3u8"
+            "display_name": "Stade Bordelais vs Lorient"
           }
         ]
       },
@@ -573,6 +211,200 @@
               "away": "New England"
             },
             "display_name": "Vancouver Whitecaps vs New England - dep.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Lecce vs Inter Milan",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Lecce",
+          "away": "Inter Milan"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-3",
+        "streams": [
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/golazo.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-3",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "golazo.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-3",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Lecce vs Inter Milan",
+            "matchup": {
+              "home": "Lecce",
+              "away": "Inter Milan"
+            },
+            "display_name": "Lecce vs Inter Milan - Stream 2"
+          },
+          {
+            "label": "Stream 3",
+            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-3",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "beinhk.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-3",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Lecce vs Inter Milan",
+            "matchup": {
+              "home": "Lecce",
+              "away": "Inter Milan"
+            },
+            "display_name": "Lecce vs Inter Milan - Stream 3"
+          },
+          {
+            "label": "golazo.m3u8",
+            "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-3",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "golazo.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-3",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Lecce vs Inter Milan",
+            "matchup": {
+              "home": "Lecce",
+              "away": "Inter Milan"
+            },
+            "display_name": "Lecce vs Inter Milan - golazo.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Bayern München vs Werder Bremen",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Bayern München",
+          "away": "Werder Bremen"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-4",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/tnt3.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-4",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "tnt3.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-4",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bayern München vs Werder Bremen",
+            "matchup": {
+              "home": "Bayern München",
+              "away": "Werder Bremen"
+            },
+            "display_name": "Bayern München vs Werder Bremen - Stream 1"
+          },
+          {
+            "label": "tnt3.m3u8",
+            "url": "https://daffodil.shadow-ran.online/tnt3.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-4",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "tnt3.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-4",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bayern München vs Werder Bremen",
+            "matchup": {
+              "home": "Bayern München",
+              "away": "Werder Bremen"
+            },
+            "display_name": "Bayern München vs Werder Bremen - tnt3.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "West Bromwich Albion vs Sheffield",
+        "sport": "soccer",
+        "matchup": {
+          "home": "West Bromwich Albion",
+          "away": "Sheffield"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-7",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/main.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "main.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "West Bromwich Albion vs Sheffield",
+            "matchup": {
+              "home": "West Bromwich Albion",
+              "away": "Sheffield"
+            },
+            "display_name": "West Bromwich Albion vs Sheffield - Stream 1"
+          },
+          {
+            "label": "main.m3u8",
+            "url": "https://daffodil.shadow-ran.online/main.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "main.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-7",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "West Bromwich Albion vs Sheffield",
+            "matchup": {
+              "home": "West Bromwich Albion",
+              "away": "Sheffield"
+            },
+            "display_name": "West Bromwich Albion vs Sheffield - main.m3u8"
           }
         ]
       }
@@ -1944,10 +1776,36 @@
         ]
       }
     ],
-    "multiview": [],
+    "multiview": [
+      {
+        "title": "Direct Link",
+        "sport": "multiview",
+        "matchup": null,
+        "page": "https://roxiestreams.info/multiview",
+        "streams": [
+          {
+            "label": "Direct Link",
+            "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/multiview",
+            "headers": {
+              "Referer": "https://roxiestreams.info/multiview",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "multiview",
+            "event_title": "Direct Link",
+            "matchup": null,
+            "display_name": "Direct Link"
+          }
+        ]
+      }
+    ],
     "darts": [
       {
-        "title": "World Darts - Day 7",
+        "title": "World Darts - Day 8",
         "sport": "darts",
         "matchup": null,
         "page": "https://roxiestreams.info/darts",
@@ -1968,9 +1826,9 @@
             },
             "drm_keys": null,
             "sport": "darts",
-            "event_title": "World Darts - Day 7",
+            "event_title": "World Darts - Day 8",
             "matchup": null,
-            "display_name": "World Darts - Day 7 - Stream 1"
+            "display_name": "World Darts - Day 8 - Stream 1"
           },
           {
             "label": "darts.m3u8",
@@ -1988,9 +1846,9 @@
             },
             "drm_keys": null,
             "sport": "darts",
-            "event_title": "World Darts - Day 7",
+            "event_title": "World Darts - Day 8",
             "matchup": null,
-            "display_name": "World Darts - Day 7 - darts.m3u8"
+            "display_name": "World Darts - Day 8 - darts.m3u8"
           }
         ]
       }
@@ -2020,9 +1878,8 @@
         "ES Tunis vs Petro De Luanda",
         "Bayern München vs Werder Bremen",
         "Stade Bordelais vs Lorient",
-        "Cambridge United vs Stevenage",
-        "Lecce vs Internazionale",
-        "West Bromwich Albion vs Sheffield United",
+        "Lecce vs Inter Milan",
+        "West Bromwich Albion vs Sheffield",
         "Vancouver Whitecaps vs New England",
         "Stream Request (Discord)"
       ],
@@ -2089,18 +1946,14 @@
         },
         {
           "label": "Stade Bordelais vs Lorient",
-          "url": "https://roxiestreams.info/soccer-streams-5"
+          "url": "https://roxiestreams.info/soccer-streams-2"
         },
         {
-          "label": "Cambridge United vs Stevenage",
-          "url": "https://roxiestreams.info/soccer-streams-6"
-        },
-        {
-          "label": "Lecce vs Internazionale",
+          "label": "Lecce vs Inter Milan",
           "url": "https://roxiestreams.info/soccer-streams-3"
         },
         {
-          "label": "West Bromwich Albion vs Sheffield United",
+          "label": "West Bromwich Albion vs Sheffield",
           "url": "https://roxiestreams.info/soccer-streams-7"
         },
         {
@@ -2128,7 +1981,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
+        "Stream 2",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2194,9 +2049,7 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC EN)",
-        "Stream 2 (ES)",
-        "Stream 3 (EN)",
+        "Stream 1",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2247,8 +2100,8 @@
         }
       ]
     },
-    "https://roxiestreams.info/soccer-streams-7": {
-      "url": "https://roxiestreams.info/soccer-streams-7",
+    "https://roxiestreams.info/soccer-streams-8": {
+      "url": "https://roxiestreams.info/soccer-streams-8",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -2263,8 +2116,8 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1 (PC)",
-        "Stream 2",
-        "Stream 3",
+        "Stream 2 (ES)",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2330,7 +2183,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
+        "Stream 2",
+        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2447,8 +2302,8 @@
         }
       ]
     },
-    "https://roxiestreams.info/soccer-streams-5": {
-      "url": "https://roxiestreams.info/soccer-streams-5",
+    "https://roxiestreams.info/soccer-streams-7": {
+      "url": "https://roxiestreams.info/soccer-streams-7",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -2462,144 +2317,7 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/soccer-streams-6": {
-      "url": "https://roxiestreams.info/soccer-streams-6",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2",
-        "Stream 3",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/soccer-streams-8": {
-      "url": "https://roxiestreams.info/soccer-streams-8",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2 (ES)",
-        "Stream 3 (EN)",
+        "Stream 1",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -4905,114 +4623,86 @@
         "https://roxiestreams.info/soccer",
         "https://roxiestreams.info/soccer-streams-1",
         "https://roxiestreams.info/soccer-streams-2",
-        "https://roxiestreams.info/soccer-streams-7",
+        "https://roxiestreams.info/soccer-streams-8",
         "https://roxiestreams.info/soccer-streams-3",
         "https://roxiestreams.info/soccer-streams-4",
-        "https://roxiestreams.info/soccer-streams-5",
-        "https://roxiestreams.info/soccer-streams-6",
-        "https://roxiestreams.info/soccer-streams-8"
+        "https://roxiestreams.info/soccer-streams-7"
       ],
       "streams": [
         {
-          "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/fsp.m3u8",
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/beines.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "fsp.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "ES Tunis vs Petro De Luanda",
-          "matchup": {
-            "home": "ES Tunis",
-            "away": "Petro De Luanda"
-          },
-          "display_name": "ES Tunis vs Petro De Luanda - Stream 1"
-        },
-        {
-          "label": "fsp.m3u8",
-          "url": "https://daffodil.shadow-ran.online/fsp.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "fsp.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-1",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "ES Tunis vs Petro De Luanda",
-          "matchup": {
-            "home": "ES Tunis",
-            "away": "Petro De Luanda"
-          },
-          "display_name": "ES Tunis vs Petro De Luanda - fsp.m3u8"
-        },
-        {
-          "label": "Stream 2 (ES)",
-          "url": "https://admin.shadow-ran.online/beines.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "beines.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-2",
+            "Referer": "https://roxiestreams.info/soccer-streams-1",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Nice vs Toulouse",
+          "event_title": "ES Tunis vs Petro De Luanda",
           "matchup": {
-            "home": "Nice",
-            "away": "Toulouse"
+            "home": "ES Tunis",
+            "away": "Petro De Luanda"
           },
-          "display_name": "Nice vs Toulouse - Stream 2 (ES)"
+          "display_name": "ES Tunis vs Petro De Luanda - Stream 2"
         },
         {
           "label": "Stream 3 (EN)",
-          "url": "https://admin.shadow-ran.online/bein.m3u8",
+          "url": "https://admin2.shadow-ran.online/bein.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
+          "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "bein.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-2",
+            "Referer": "https://roxiestreams.info/soccer-streams-1",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Nice vs Toulouse",
+          "event_title": "ES Tunis vs Petro De Luanda",
           "matchup": {
-            "home": "Nice",
-            "away": "Toulouse"
+            "home": "ES Tunis",
+            "away": "Petro De Luanda"
           },
-          "display_name": "Nice vs Toulouse - Stream 3 (EN)"
+          "display_name": "ES Tunis vs Petro De Luanda - Stream 3 (EN)"
         },
         {
           "label": "beines.m3u8",
           "url": "https://daffodil.shadow-ran.online/beines.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-2",
+          "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
           "path": "beines.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-1",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "ES Tunis vs Petro De Luanda",
+          "matchup": {
+            "home": "ES Tunis",
+            "away": "Petro De Luanda"
+          },
+          "display_name": "ES Tunis vs Petro De Luanda - beines.m3u8"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-2",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-2",
             "Origin": "https://roxiestreams.info",
@@ -5021,288 +4711,12 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Nice vs Toulouse",
-          "matchup": {
-            "home": "Nice",
-            "away": "Toulouse"
-          },
-          "display_name": "Nice vs Toulouse - beines.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "West Bromwich Albion vs Sheffield United",
-          "matchup": {
-            "home": "West Bromwich Albion",
-            "away": "Sheffield United"
-          },
-          "display_name": "West Bromwich Albion vs Sheffield United - Stream 2"
-        },
-        {
-          "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/main.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "main.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "West Bromwich Albion vs Sheffield United",
-          "matchup": {
-            "home": "West Bromwich Albion",
-            "away": "Sheffield United"
-          },
-          "display_name": "West Bromwich Albion vs Sheffield United - Stream 3"
-        },
-        {
-          "label": "golazo.m3u8",
-          "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "West Bromwich Albion vs Sheffield United",
-          "matchup": {
-            "home": "West Bromwich Albion",
-            "away": "Sheffield United"
-          },
-          "display_name": "West Bromwich Albion vs Sheffield United - golazo.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/monaco.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "monaco.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Lecce vs Internazionale",
-          "matchup": {
-            "home": "Lecce",
-            "away": "Internazionale"
-          },
-          "display_name": "Lecce vs Internazionale - Stream 1"
-        },
-        {
-          "label": "monaco.m3u8",
-          "url": "https://daffodil.shadow-ran.online/monaco.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "monaco.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Lecce vs Internazionale",
-          "matchup": {
-            "home": "Lecce",
-            "away": "Internazionale"
-          },
-          "display_name": "Lecce vs Internazionale - monaco.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/tnt3.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "tnt3.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Bayern München vs Werder Bremen",
-          "matchup": {
-            "home": "Bayern München",
-            "away": "Werder Bremen"
-          },
-          "display_name": "Bayern München vs Werder Bremen - Stream 1"
-        },
-        {
-          "label": "tnt3.m3u8",
-          "url": "https://daffodil.shadow-ran.online/tnt3.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "tnt3.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Bayern München vs Werder Bremen",
-          "matchup": {
-            "home": "Bayern München",
-            "away": "Werder Bremen"
-          },
-          "display_name": "Bayern München vs Werder Bremen - tnt3.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/tnt2.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-5",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "tnt2.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-5",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
           "event_title": "Stade Bordelais vs Lorient",
           "matchup": {
             "home": "Stade Bordelais",
             "away": "Lorient"
           },
-          "display_name": "Stade Bordelais vs Lorient - Stream 2"
-        },
-        {
-          "label": "tnt2.m3u8",
-          "url": "https://daffodil.shadow-ran.online/tnt2.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-5",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "tnt2.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-5",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Stade Bordelais vs Lorient",
-          "matchup": {
-            "home": "Stade Bordelais",
-            "away": "Lorient"
-          },
-          "display_name": "Stade Bordelais vs Lorient - tnt2.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/tnt.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "tnt.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Cambridge United vs Stevenage",
-          "matchup": {
-            "home": "Cambridge United",
-            "away": "Stevenage"
-          },
-          "display_name": "Cambridge United vs Stevenage - Stream 2"
-        },
-        {
-          "label": "Stream 3",
-          "url": "https://admin.shadow-ran.online/cbssn.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "cbssn.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Cambridge United vs Stevenage",
-          "matchup": {
-            "home": "Cambridge United",
-            "away": "Stevenage"
-          },
-          "display_name": "Cambridge United vs Stevenage - Stream 3"
-        },
-        {
-          "label": "tnt.m3u8",
-          "url": "https://daffodil.shadow-ran.online/tnt.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "tnt.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Cambridge United vs Stevenage",
-          "matchup": {
-            "home": "Cambridge United",
-            "away": "Stevenage"
-          },
-          "display_name": "Cambridge United vs Stevenage - tnt.m3u8"
+          "display_name": "Stade Bordelais vs Lorient"
         },
         {
           "label": "Stream 2 (ES)",
@@ -5372,6 +4786,167 @@
             "away": "New England"
           },
           "display_name": "Vancouver Whitecaps vs New England - dep.m3u8"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/golazo.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-3",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "golazo.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-3",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Lecce vs Inter Milan",
+          "matchup": {
+            "home": "Lecce",
+            "away": "Inter Milan"
+          },
+          "display_name": "Lecce vs Inter Milan - Stream 2"
+        },
+        {
+          "label": "Stream 3",
+          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-3",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "beinhk.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-3",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Lecce vs Inter Milan",
+          "matchup": {
+            "home": "Lecce",
+            "away": "Inter Milan"
+          },
+          "display_name": "Lecce vs Inter Milan - Stream 3"
+        },
+        {
+          "label": "golazo.m3u8",
+          "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-3",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "golazo.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-3",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Lecce vs Inter Milan",
+          "matchup": {
+            "home": "Lecce",
+            "away": "Inter Milan"
+          },
+          "display_name": "Lecce vs Inter Milan - golazo.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/tnt3.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "tnt3.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bayern München vs Werder Bremen",
+          "matchup": {
+            "home": "Bayern München",
+            "away": "Werder Bremen"
+          },
+          "display_name": "Bayern München vs Werder Bremen - Stream 1"
+        },
+        {
+          "label": "tnt3.m3u8",
+          "url": "https://daffodil.shadow-ran.online/tnt3.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-4",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "tnt3.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-4",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bayern München vs Werder Bremen",
+          "matchup": {
+            "home": "Bayern München",
+            "away": "Werder Bremen"
+          },
+          "display_name": "Bayern München vs Werder Bremen - tnt3.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/main.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "main.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "West Bromwich Albion vs Sheffield",
+          "matchup": {
+            "home": "West Bromwich Albion",
+            "away": "Sheffield"
+          },
+          "display_name": "West Bromwich Albion vs Sheffield - Stream 1"
+        },
+        {
+          "label": "main.m3u8",
+          "url": "https://daffodil.shadow-ran.online/main.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "main.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-7",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "West Bromwich Albion vs Sheffield",
+          "matchup": {
+            "home": "West Bromwich Albion",
+            "away": "Sheffield"
+          },
+          "display_name": "West Bromwich Albion vs Sheffield - main.m3u8"
         }
       ]
     },
@@ -6538,7 +6113,25 @@
       "pages": [
         "https://roxiestreams.info/multiview"
       ],
-      "streams": []
+      "streams": [
+        {
+          "label": "Direct Link",
+          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/multiview",
+          "headers": {
+            "Referer": "https://roxiestreams.info/multiview",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "multiview",
+          "event_title": "Direct Link",
+          "matchup": null,
+          "display_name": "Direct Link"
+        }
+      ]
     },
     "darts": {
       "pages": [
@@ -6561,9 +6154,9 @@
           },
           "drm_keys": null,
           "sport": "darts",
-          "event_title": "World Darts - Day 7",
+          "event_title": "World Darts - Day 8",
           "matchup": null,
-          "display_name": "World Darts - Day 7 - Stream 1"
+          "display_name": "World Darts - Day 8 - Stream 1"
         },
         {
           "label": "darts.m3u8",
@@ -6581,14 +6174,14 @@
           },
           "drm_keys": null,
           "sport": "darts",
-          "event_title": "World Darts - Day 7",
+          "event_title": "World Darts - Day 8",
           "matchup": null,
-          "display_name": "World Darts - Day 7 - darts.m3u8"
+          "display_name": "World Darts - Day 8 - darts.m3u8"
         }
       ]
     }
   },
-  "stream_count": 70,
+  "stream_count": 65,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
