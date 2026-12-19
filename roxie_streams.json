@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T13:45:42+00:00",
+  "scraped_at": "2026-12-19T18:00:03+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -485,7 +485,7 @@
         "page": "https://roxiestreams.info/soccer-streams-15",
         "streams": [
           {
-            "label": "Stream 2",
+            "label": "Stream 1",
             "url": "https://admin2.shadow-ran.online/prem.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-15",
@@ -505,10 +505,10 @@
               "home": "Manchester City",
               "away": "Hull"
             },
-            "display_name": "Manchester City vs Hull - Stream 2"
+            "display_name": "Manchester City vs Hull - Stream 1"
           },
           {
-            "label": "Stream 3",
+            "label": "Stream 2",
             "url": "https://admin2.shadow-ran.online/sky.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-15",
@@ -528,16 +528,16 @@
               "home": "Manchester City",
               "away": "Hull"
             },
-            "display_name": "Manchester City vs Hull - Stream 3"
+            "display_name": "Manchester City vs Hull - Stream 2"
           },
           {
-            "label": "beines.m3u8",
-            "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+            "label": "prem.m3u8",
+            "url": "https://daffodil.shadow-ran.online/prem.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-15",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "beines.m3u8",
+            "path": "prem.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-15",
               "Origin": "https://roxiestreams.info",
@@ -551,7 +551,7 @@
               "home": "Manchester City",
               "away": "Hull"
             },
-            "display_name": "Manchester City vs Hull - beines.m3u8"
+            "display_name": "Manchester City vs Hull - prem.m3u8"
           }
         ]
       },
@@ -586,6 +586,29 @@
               "away": "Pierre Milizac"
             },
             "display_name": "PSG vs Pierre Milizac - Stream 2"
+          },
+          {
+            "label": "beines.m3u8",
+            "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-16",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "beines.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-16",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "PSG vs Pierre Milizac",
+            "matchup": {
+              "home": "PSG",
+              "away": "Pierre Milizac"
+            },
+            "display_name": "PSG vs Pierre Milizac - beines.m3u8"
           }
         ]
       },
@@ -600,12 +623,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/amazon.m3u8",
+            "url": "https://admin2.shadow-ran.online/fs2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-17",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "amazon.m3u8",
+            "path": "fs2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-17",
               "Origin": "https://roxiestreams.info",
@@ -622,36 +645,13 @@
             "display_name": "Al Quadisiya vs Al-Ahli - Stream 1"
           },
           {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/tele.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-17",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "tele.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-17",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Al Quadisiya vs Al-Ahli",
-            "matchup": {
-              "home": "Al Quadisiya",
-              "away": "Al-Ahli"
-            },
-            "display_name": "Al Quadisiya vs Al-Ahli - Stream 2"
-          },
-          {
-            "label": "amazon.m3u8",
-            "url": "https://daffodil.shadow-ran.online/amazon.m3u8",
+            "label": "fs2.m3u8",
+            "url": "https://daffodil.shadow-ran.online/fs2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-17",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "amazon.m3u8",
+            "path": "fs2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-17",
               "Origin": "https://roxiestreams.info",
@@ -665,64 +665,64 @@
               "home": "Al Quadisiya",
               "away": "Al-Ahli"
             },
-            "display_name": "Al Quadisiya vs Al-Ahli - amazon.m3u8"
+            "display_name": "Al Quadisiya vs Al-Ahli - fs2.m3u8"
           }
         ]
       },
       {
-        "title": "Milan vs Como",
+        "title": "Liverpool vs Tottenham",
         "sport": "soccer",
         "matchup": {
-          "home": "Milan",
-          "away": "Como"
+          "home": "Liverpool",
+          "away": "Tottenham"
         },
-        "page": "https://roxiestreams.info/soccer-streams-18",
+        "page": "https://roxiestreams.info/soccer-streams-19",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/test.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/main.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-18",
+            "source_page": "https://roxiestreams.info/soccer-streams-19",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "test.m3u8",
+            "path": "main.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-18",
+              "Referer": "https://roxiestreams.info/soccer-streams-19",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Milan vs Como",
+            "event_title": "Liverpool vs Tottenham",
             "matchup": {
-              "home": "Milan",
-              "away": "Como"
+              "home": "Liverpool",
+              "away": "Tottenham"
             },
-            "display_name": "Milan vs Como - Stream 1"
+            "display_name": "Liverpool vs Tottenham - Stream 2"
           },
           {
-            "label": "test.m3u8",
-            "url": "https://daffodil.shadow-ran.online/test.m3u8",
+            "label": "main.m3u8",
+            "url": "https://daffodil.shadow-ran.online/main.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-18",
+            "source_page": "https://roxiestreams.info/soccer-streams-19",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "test.m3u8",
+            "path": "main.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-18",
+              "Referer": "https://roxiestreams.info/soccer-streams-19",
               "Origin": "https://roxiestreams.info",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Milan vs Como",
+            "event_title": "Liverpool vs Tottenham",
             "matchup": {
-              "home": "Milan",
-              "away": "Como"
+              "home": "Liverpool",
+              "away": "Tottenham"
             },
-            "display_name": "Milan vs Como - test.m3u8"
+            "display_name": "Liverpool vs Tottenham - main.m3u8"
           }
         ]
       },
@@ -780,6 +780,63 @@
               "away": "Belgrano"
             },
             "display_name": "River Plate vs Belgrano - dazn.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Newport County vs Oldham Athletic",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Newport County",
+          "away": "Oldham Athletic"
+        },
+        "page": "https://roxiestreams.info/soccer-streams-21",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/oldham.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-21",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "oldham.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-21",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Newport County vs Oldham Athletic",
+            "matchup": {
+              "home": "Newport County",
+              "away": "Oldham Athletic"
+            },
+            "display_name": "Newport County vs Oldham Athletic - Stream 1"
+          },
+          {
+            "label": "oldham.m3u8",
+            "url": "https://daffodil.shadow-ran.online/oldham.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-21",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "oldham.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-21",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Newport County vs Oldham Athletic",
+            "matchup": {
+              "home": "Newport County",
+              "away": "Oldham Athletic"
+            },
+            "display_name": "Newport County vs Oldham Athletic - oldham.m3u8"
           }
         ]
       },
@@ -955,11 +1012,11 @@
         ]
       },
       {
-        "title": "Sassuolo vs Parma",
+        "title": "Milan vs Como",
         "sport": "soccer",
         "matchup": {
-          "home": "Sassuolo",
-          "away": "Parma"
+          "home": "Milan",
+          "away": "Como"
         },
         "page": "https://roxiestreams.info/soccer-streams-7",
         "streams": [
@@ -979,12 +1036,12 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Sassuolo vs Parma",
+            "event_title": "Milan vs Como",
             "matchup": {
-              "home": "Sassuolo",
-              "away": "Parma"
+              "home": "Milan",
+              "away": "Como"
             },
-            "display_name": "Sassuolo vs Parma - Stream 1"
+            "display_name": "Milan vs Como - Stream 1"
           },
           {
             "label": "beinhk.m3u8",
@@ -1002,12 +1059,12 @@
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "Sassuolo vs Parma",
+            "event_title": "Milan vs Como",
             "matchup": {
-              "home": "Sassuolo",
-              "away": "Parma"
+              "home": "Milan",
+              "away": "Como"
             },
-            "display_name": "Sassuolo vs Parma - beinhk.m3u8"
+            "display_name": "Milan vs Como - beinhk.m3u8"
           }
         ]
       },
@@ -1369,11 +1426,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/ncaa.m3u8",
+            "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ncaa-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "ncaa.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ncaa-streams-1",
@@ -1392,11 +1449,11 @@
           },
           {
             "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
+            "url": "https://admin.shadow-ran.online/ncaa.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ncaa-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "admin",
             "path": "ncaa.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ncaa-streams-1",
@@ -1702,11 +1759,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/nhl2.m3u8",
+            "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nhl-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "nhl2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nhl-streams-2",
@@ -2108,11 +2165,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/ppv.m3u8",
+            "url": "https://admin2.shadow-ran.online/ppv.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "ppv.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-1",
@@ -2242,29 +2299,6 @@
               "away": "McKee"
             },
             "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/ppv3alt.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/ppv-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "ppv3alt.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/ppv-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "fighting",
-            "event_title": "PFL Lyon: Lapilus vs. McKee",
-            "matchup": {
-              "home": "PFL Lyon: Lapilus",
-              "away": "McKee"
-            },
-            "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 2"
           },
           {
             "label": "ppv3.m3u8",
@@ -2520,11 +2554,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/ppv.m3u8",
+            "url": "https://admin2.shadow-ran.online/ppv.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "ppv.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-1",
@@ -2712,6 +2746,7 @@
         "Leeds vs Fulham",
         "Manchester City vs Hull",
         "Gillingham vs Cheltenham Town",
+        "Newport County vs Oldham Athletic",
         "Burnley vs Stoke City",
         "Middlesbrough vs Portsmouth",
         "Norwich vs Wolves",
@@ -2819,6 +2854,10 @@
           "url": "https://roxiestreams.info/soccer-streams-9"
         },
         {
+          "label": "Newport County vs Oldham Athletic",
+          "url": "https://roxiestreams.info/soccer-streams-21"
+        },
+        {
           "label": "Burnley vs Stoke City",
           "url": "https://roxiestreams.info/soccer-streams-11"
         },
@@ -2848,7 +2887,7 @@
         },
         {
           "label": "Milan vs Como",
-          "url": "https://roxiestreams.info/soccer-streams-18"
+          "url": "https://roxiestreams.info/soccer-streams-7"
         },
         {
           "label": "Liverpool vs Tottenham",
@@ -3363,9 +3402,8 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC)",
+        "Stream 1",
         "Stream 2",
-        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3499,73 +3537,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/soccer-streams-18": {
-      "url": "https://roxiestreams.info/soccer-streams-18",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3633,6 +3604,7 @@
         "MultiView",
         "Stream 1 (PC)",
         "Stream 2",
+        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3685,6 +3657,72 @@
     },
     "https://roxiestreams.info/soccer-streams-20": {
       "url": "https://roxiestreams.info/soccer-streams-20",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/soccer-streams-21": {
+      "url": "https://roxiestreams.info/soccer-streams-21",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -5888,7 +5926,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -6358,9 +6395,9 @@
         "https://roxiestreams.info/soccer-streams-15",
         "https://roxiestreams.info/soccer-streams-16",
         "https://roxiestreams.info/soccer-streams-17",
-        "https://roxiestreams.info/soccer-streams-18",
         "https://roxiestreams.info/soccer-streams-19",
         "https://roxiestreams.info/soccer-streams-20",
+        "https://roxiestreams.info/soccer-streams-21",
         "https://roxiestreams.info/soccer-streams-3",
         "https://roxiestreams.info/soccer-streams-4",
         "https://roxiestreams.info/soccer-streams-5",
@@ -6715,7 +6752,7 @@
           "display_name": "Leeds vs Fulham - usa.m3u8"
         },
         {
-          "label": "Stream 2",
+          "label": "Stream 1",
           "url": "https://admin2.shadow-ran.online/prem.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-15",
@@ -6735,10 +6772,10 @@
             "home": "Manchester City",
             "away": "Hull"
           },
-          "display_name": "Manchester City vs Hull - Stream 2"
+          "display_name": "Manchester City vs Hull - Stream 1"
         },
         {
-          "label": "Stream 3",
+          "label": "Stream 2",
           "url": "https://admin2.shadow-ran.online/sky.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-15",
@@ -6758,16 +6795,16 @@
             "home": "Manchester City",
             "away": "Hull"
           },
-          "display_name": "Manchester City vs Hull - Stream 3"
+          "display_name": "Manchester City vs Hull - Stream 2"
         },
         {
-          "label": "beines.m3u8",
-          "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+          "label": "prem.m3u8",
+          "url": "https://daffodil.shadow-ran.online/prem.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-15",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "beines.m3u8",
+          "path": "prem.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-15",
             "Origin": "https://roxiestreams.info",
@@ -6781,7 +6818,7 @@
             "home": "Manchester City",
             "away": "Hull"
           },
-          "display_name": "Manchester City vs Hull - beines.m3u8"
+          "display_name": "Manchester City vs Hull - prem.m3u8"
         },
         {
           "label": "Stream 2",
@@ -6807,13 +6844,36 @@
           "display_name": "PSG vs Pierre Milizac - Stream 2"
         },
         {
+          "label": "beines.m3u8",
+          "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-16",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "beines.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-16",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "PSG vs Pierre Milizac",
+          "matchup": {
+            "home": "PSG",
+            "away": "Pierre Milizac"
+          },
+          "display_name": "PSG vs Pierre Milizac - beines.m3u8"
+        },
+        {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/amazon.m3u8",
+          "url": "https://admin2.shadow-ran.online/fs2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-17",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "amazon.m3u8",
+          "path": "fs2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-17",
             "Origin": "https://roxiestreams.info",
@@ -6830,96 +6890,73 @@
           "display_name": "Al Quadisiya vs Al-Ahli - Stream 1"
         },
         {
+          "label": "fs2.m3u8",
+          "url": "https://daffodil.shadow-ran.online/fs2.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-17",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "fs2.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-17",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Al Quadisiya vs Al-Ahli",
+          "matchup": {
+            "home": "Al Quadisiya",
+            "away": "Al-Ahli"
+          },
+          "display_name": "Al Quadisiya vs Al-Ahli - fs2.m3u8"
+        },
+        {
           "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/tele.m3u8",
+          "url": "https://admin2.shadow-ran.online/main.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-17",
+          "source_page": "https://roxiestreams.info/soccer-streams-19",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "tele.m3u8",
+          "path": "main.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-17",
+            "Referer": "https://roxiestreams.info/soccer-streams-19",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Al Quadisiya vs Al-Ahli",
+          "event_title": "Liverpool vs Tottenham",
           "matchup": {
-            "home": "Al Quadisiya",
-            "away": "Al-Ahli"
+            "home": "Liverpool",
+            "away": "Tottenham"
           },
-          "display_name": "Al Quadisiya vs Al-Ahli - Stream 2"
+          "display_name": "Liverpool vs Tottenham - Stream 2"
         },
         {
-          "label": "amazon.m3u8",
-          "url": "https://daffodil.shadow-ran.online/amazon.m3u8",
+          "label": "main.m3u8",
+          "url": "https://daffodil.shadow-ran.online/main.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-17",
+          "source_page": "https://roxiestreams.info/soccer-streams-19",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "amazon.m3u8",
+          "path": "main.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-17",
+            "Referer": "https://roxiestreams.info/soccer-streams-19",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Al Quadisiya vs Al-Ahli",
+          "event_title": "Liverpool vs Tottenham",
           "matchup": {
-            "home": "Al Quadisiya",
-            "away": "Al-Ahli"
+            "home": "Liverpool",
+            "away": "Tottenham"
           },
-          "display_name": "Al Quadisiya vs Al-Ahli - amazon.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/test.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-18",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "test.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-18",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Milan vs Como",
-          "matchup": {
-            "home": "Milan",
-            "away": "Como"
-          },
-          "display_name": "Milan vs Como - Stream 1"
-        },
-        {
-          "label": "test.m3u8",
-          "url": "https://daffodil.shadow-ran.online/test.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-18",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "test.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-18",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Milan vs Como",
-          "matchup": {
-            "home": "Milan",
-            "away": "Como"
-          },
-          "display_name": "Milan vs Como - test.m3u8"
+          "display_name": "Liverpool vs Tottenham - main.m3u8"
         },
         {
           "label": "Stream 1",
@@ -6966,6 +7003,52 @@
             "away": "Belgrano"
           },
           "display_name": "River Plate vs Belgrano - dazn.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/oldham.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-21",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "oldham.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-21",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Newport County vs Oldham Athletic",
+          "matchup": {
+            "home": "Newport County",
+            "away": "Oldham Athletic"
+          },
+          "display_name": "Newport County vs Oldham Athletic - Stream 1"
+        },
+        {
+          "label": "oldham.m3u8",
+          "url": "https://daffodil.shadow-ran.online/oldham.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-21",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "oldham.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-21",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Newport County vs Oldham Athletic",
+          "matchup": {
+            "home": "Newport County",
+            "away": "Oldham Athletic"
+          },
+          "display_name": "Newport County vs Oldham Athletic - oldham.m3u8"
         },
         {
           "label": "Stream 1",
@@ -7121,12 +7204,12 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Sassuolo vs Parma",
+          "event_title": "Milan vs Como",
           "matchup": {
-            "home": "Sassuolo",
-            "away": "Parma"
+            "home": "Milan",
+            "away": "Como"
           },
-          "display_name": "Sassuolo vs Parma - Stream 1"
+          "display_name": "Milan vs Como - Stream 1"
         },
         {
           "label": "beinhk.m3u8",
@@ -7144,12 +7227,12 @@
           },
           "drm_keys": null,
           "sport": "soccer",
-          "event_title": "Sassuolo vs Parma",
+          "event_title": "Milan vs Como",
           "matchup": {
-            "home": "Sassuolo",
-            "away": "Parma"
+            "home": "Milan",
+            "away": "Como"
           },
-          "display_name": "Sassuolo vs Parma - beinhk.m3u8"
+          "display_name": "Milan vs Como - beinhk.m3u8"
         },
         {
           "label": "Stream 1",
@@ -7457,11 +7540,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/ncaa.m3u8",
+          "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ncaa-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "ncaa.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ncaa-streams-1",
@@ -7480,11 +7563,11 @@
         },
         {
           "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
+          "url": "https://admin.shadow-ran.online/ncaa.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ncaa-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "admin",
           "path": "ncaa.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ncaa-streams-1",
@@ -7749,11 +7832,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/nhl2.m3u8",
+          "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nhl-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "nhl2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nhl-streams-2",
@@ -8077,11 +8160,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/ppv.m3u8",
+          "url": "https://admin2.shadow-ran.online/ppv.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "ppv.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-1",
@@ -8189,29 +8272,6 @@
             "away": "McKee"
           },
           "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 1"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/ppv3alt.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/ppv-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "ppv3alt.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/ppv-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "fighting",
-          "event_title": "PFL Lyon: Lapilus vs. McKee",
-          "matchup": {
-            "home": "PFL Lyon: Lapilus",
-            "away": "McKee"
-          },
-          "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 2"
         },
         {
           "label": "ppv3.m3u8",
@@ -8445,11 +8505,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/ppv.m3u8",
+          "url": "https://admin2.shadow-ran.online/ppv.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "ppv.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-1",
@@ -8584,7 +8644,7 @@
       ]
     }
   },
-  "stream_count": 93,
+  "stream_count": 94,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
