@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T21:10:24+00:00",
+  "scraped_at": "2026-12-19T23:54:06+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -1196,11 +1196,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/nba.m3u8",
+            "url": "https://admin2.shadow-ran.online/nba.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nba-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "nba.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nba-streams-1",
@@ -1665,7 +1665,7 @@
         "page": "https://roxiestreams.info/nfl-streams-2",
         "streams": [
           {
-            "label": "Stream 1",
+            "label": "Stream 2",
             "url": "https://admin2.shadow-ran.online/nfl2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-2",
@@ -1685,7 +1685,7 @@
               "home": "Chicago Bears",
               "away": "Buffalo Bills"
             },
-            "display_name": "Chicago Bears vs Buffalo Bills - Stream 1"
+            "display_name": "Chicago Bears vs Buffalo Bills - Stream 2"
           },
           {
             "label": "nfl2.m3u8",
@@ -2205,6 +2205,29 @@
             "display_name": "DEVIN HANEY vs PARO - Stream 1"
           },
           {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ppvalt.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ppv-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "ppvalt.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ppv-streams-2",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "fighting",
+            "event_title": "DEVIN HANEY vs PARO",
+            "matchup": {
+              "home": "DEVIN HANEY",
+              "away": "PARO"
+            },
+            "display_name": "DEVIN HANEY vs PARO - Stream 2"
+          },
+          {
             "label": "ppv2.m3u8",
             "url": "https://daffodil.shadow-ran.online/ppv2.m3u8",
             "type": "m3u8",
@@ -2592,6 +2615,29 @@
               "away": "PARO"
             },
             "display_name": "DEVIN HANEY vs PARO - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ppvalt.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ppv-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "ppvalt.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ppv-streams-2",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "ppv",
+            "event_title": "DEVIN HANEY vs PARO",
+            "matchup": {
+              "home": "DEVIN HANEY",
+              "away": "PARO"
+            },
+            "display_name": "DEVIN HANEY vs PARO - Stream 2"
           },
           {
             "label": "ppv2.m3u8",
@@ -4880,7 +4926,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
+        "Stream 2",
+        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5692,6 +5740,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -7177,11 +7226,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/nba.m3u8",
+          "url": "https://admin2.shadow-ran.online/nba.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nba-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "nba.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nba-streams-1",
@@ -7578,7 +7627,7 @@
           "display_name": "Seattle Seahawks vs Philadelphia Eagles - nfl.m3u8"
         },
         {
-          "label": "Stream 1",
+          "label": "Stream 2",
           "url": "https://admin2.shadow-ran.online/nfl2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-2",
@@ -7598,7 +7647,7 @@
             "home": "Chicago Bears",
             "away": "Buffalo Bills"
           },
-          "display_name": "Chicago Bears vs Buffalo Bills - Stream 1"
+          "display_name": "Chicago Bears vs Buffalo Bills - Stream 2"
         },
         {
           "label": "nfl2.m3u8",
@@ -8041,6 +8090,29 @@
           "display_name": "DEVIN HANEY vs PARO - Stream 1"
         },
         {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ppvalt.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ppv-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "ppvalt.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ppv-streams-2",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "fighting",
+          "event_title": "DEVIN HANEY vs PARO",
+          "matchup": {
+            "home": "DEVIN HANEY",
+            "away": "PARO"
+          },
+          "display_name": "DEVIN HANEY vs PARO - Stream 2"
+        },
+        {
           "label": "ppv2.m3u8",
           "url": "https://daffodil.shadow-ran.online/ppv2.m3u8",
           "type": "m3u8",
@@ -8386,6 +8458,29 @@
           "display_name": "DEVIN HANEY vs PARO - Stream 1"
         },
         {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ppvalt.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ppv-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "ppvalt.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ppv-streams-2",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "ppv",
+          "event_title": "DEVIN HANEY vs PARO",
+          "matchup": {
+            "home": "DEVIN HANEY",
+            "away": "PARO"
+          },
+          "display_name": "DEVIN HANEY vs PARO - Stream 2"
+        },
+        {
           "label": "ppv2.m3u8",
           "url": "https://daffodil.shadow-ran.online/ppv2.m3u8",
           "type": "m3u8",
@@ -8457,7 +8552,7 @@
       ]
     }
   },
-  "stream_count": 93,
+  "stream_count": 95,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
