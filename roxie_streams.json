@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T18:00:03+00:00",
+  "scraped_at": "2026-12-19T21:10:24+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -26,13 +26,13 @@
       "start_time": "Dec 19, 2026 9:00 AM"
     },
     {
-      "name": "NFL",
-      "page": "https://roxiestreams.info/nfl",
-      "start_time": "Dec 19, 2026 2:00 PM"
-    },
-    {
       "name": "East vs West XXVIII",
       "page": "https://roxiestreams.info/ppv-streams-1",
+      "start_time": "Dec 19, 2026 10:00 AM"
+    },
+    {
+      "name": "NFL",
+      "page": "https://roxiestreams.info/nfl",
       "start_time": "Dec 19, 2026 2:00 PM"
     },
     {
@@ -87,12 +87,12 @@
           },
           {
             "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/foot.m3u8",
+            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "foot.m3u8",
+            "path": "beinhk.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/soccer-streams-1",
               "Origin": "https://roxiestreams.info",
@@ -200,7 +200,7 @@
         "page": "https://roxiestreams.info/soccer-streams-6",
         "streams": [
           {
-            "label": "Stream 1",
+            "label": "Stream 2 (ES)",
             "url": "https://admin2.shadow-ran.online/dep.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/soccer-streams-6",
@@ -220,7 +220,30 @@
               "home": "Barcelona",
               "away": "Real Sociedad"
             },
-            "display_name": "Barcelona vs Real Sociedad - Stream 1"
+            "display_name": "Barcelona vs Real Sociedad - Stream 2 (ES)"
+          },
+          {
+            "label": "Stream 3 (EN)",
+            "url": "https://admin2.shadow-ran.online/barca.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "barca.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-6",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Barcelona vs Real Sociedad",
+            "matchup": {
+              "home": "Barcelona",
+              "away": "Real Sociedad"
+            },
+            "display_name": "Barcelona vs Real Sociedad - Stream 3 (EN)"
           },
           {
             "label": "dep.m3u8",
@@ -1021,29 +1044,6 @@
         "page": "https://roxiestreams.info/soccer-streams-7",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "beinhk.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-7",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Milan vs Como",
-            "matchup": {
-              "home": "Milan",
-              "away": "Como"
-            },
-            "display_name": "Milan vs Como - Stream 1"
-          },
-          {
             "label": "beinhk.m3u8",
             "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
@@ -1416,11 +1416,11 @@
     ],
     "nfl": [
       {
-        "title": "Iowa vs Tennessee",
+        "title": "South Dakota vs South Dakota State",
         "sport": "nfl",
         "matchup": {
-          "home": "Iowa",
-          "away": "Tennessee"
+          "home": "South Dakota",
+          "away": "South Dakota State"
         },
         "page": "https://roxiestreams.info/ncaa-streams-1",
         "streams": [
@@ -1440,12 +1440,12 @@
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
+            "event_title": "South Dakota vs South Dakota State",
             "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
+              "home": "South Dakota",
+              "away": "South Dakota State"
             },
-            "display_name": "Iowa vs Tennessee - Stream 1"
+            "display_name": "South Dakota vs South Dakota State - Stream 1"
           },
           {
             "label": "Stream 2",
@@ -1463,12 +1463,12 @@
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
+            "event_title": "South Dakota vs South Dakota State",
             "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
+              "home": "South Dakota",
+              "away": "South Dakota State"
             },
-            "display_name": "Iowa vs Tennessee - Stream 2"
+            "display_name": "South Dakota vs South Dakota State - Stream 2"
           },
           {
             "label": "ncaa.m3u8",
@@ -1486,12 +1486,12 @@
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
+            "event_title": "South Dakota vs South Dakota State",
             "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
+              "home": "South Dakota",
+              "away": "South Dakota State"
             },
-            "display_name": "Iowa vs Tennessee - ncaa.m3u8"
+            "display_name": "South Dakota vs South Dakota State - ncaa.m3u8"
           }
         ]
       },
@@ -1526,6 +1526,29 @@
               "away": "Miami"
             },
             "display_name": "Texas Tech vs Miami - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ncaa2alt.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ncaa-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "ncaa2alt.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ncaa-streams-2",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "Texas Tech vs Miami",
+            "matchup": {
+              "home": "Texas Tech",
+              "away": "Miami"
+            },
+            "display_name": "Texas Tech vs Miami - Stream 2"
           },
           {
             "label": "ncaa2.m3u8",
@@ -1806,11 +1829,11 @@
         ]
       },
       {
-        "title": "Utah Mammoth vs Edmonton Oilers",
+        "title": "San Jose Sharks vs Vancouver Canucks",
         "sport": "nhl",
         "matchup": {
-          "home": "Utah Mammoth",
-          "away": "Edmonton Oilers"
+          "home": "San Jose Sharks",
+          "away": "Vancouver Canucks"
         },
         "page": "https://roxiestreams.info/nhl-streams-3",
         "streams": [
@@ -1830,12 +1853,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Edmonton Oilers",
+            "event_title": "San Jose Sharks vs Vancouver Canucks",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Edmonton Oilers"
+              "home": "San Jose Sharks",
+              "away": "Vancouver Canucks"
             },
-            "display_name": "Utah Mammoth vs Edmonton Oilers - Stream 1"
+            "display_name": "San Jose Sharks vs Vancouver Canucks - Stream 1"
           },
           {
             "label": "nhl3.m3u8",
@@ -1853,12 +1876,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Edmonton Oilers",
+            "event_title": "San Jose Sharks vs Vancouver Canucks",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Edmonton Oilers"
+              "home": "San Jose Sharks",
+              "away": "Vancouver Canucks"
             },
-            "display_name": "Utah Mammoth vs Edmonton Oilers - nhl3.m3u8"
+            "display_name": "San Jose Sharks vs Vancouver Canucks - nhl3.m3u8"
           }
         ]
       },
@@ -2087,68 +2110,6 @@
               "away": "Minnesota Wild"
             },
             "display_name": "Montreal Canadiens vs Minnesota Wild - nhl7.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Dallas Stars vs Winnipeg Jets",
-        "sport": "nhl",
-        "matchup": {
-          "home": "Dallas Stars",
-          "away": "Winnipeg Jets"
-        },
-        "page": "https://roxiestreams.info/nhl-streams-8",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nhl-streams-8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nhl-streams-8",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "Dallas Stars vs Winnipeg Jets",
-            "matchup": {
-              "home": "Dallas Stars",
-              "away": "Winnipeg Jets"
-            },
-            "display_name": "Dallas Stars vs Winnipeg Jets"
-          }
-        ]
-      },
-      {
-        "title": "San Jose Sharks vs Vancouver Canucks",
-        "sport": "nhl",
-        "matchup": {
-          "home": "San Jose Sharks",
-          "away": "Vancouver Canucks"
-        },
-        "page": "https://roxiestreams.info/nhl-streams-9",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nhl-streams-9",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nhl-streams-9",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "San Jose Sharks vs Vancouver Canucks",
-            "matchup": {
-              "home": "San Jose Sharks",
-              "away": "Vancouver Canucks"
-            },
-            "display_name": "San Jose Sharks vs Vancouver Canucks"
           }
         ]
       }
@@ -3072,7 +3033,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
+        "Stream 2 (ES)",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -4626,6 +4589,7 @@
         "College GameDay",
         "Iowa vs Tennessee",
         "Boise State vs Texas",
+        "South Dakota vs South Dakota State",
         "Texas Tech vs Miami"
       ],
       "links": [
@@ -4688,6 +4652,10 @@
         {
           "label": "Boise State vs Texas",
           "url": "https://roxiestreams.info/ncaa-streams-2"
+        },
+        {
+          "label": "South Dakota vs South Dakota State",
+          "url": "https://roxiestreams.info/ncaa-streams-1"
         },
         {
           "label": "Texas Tech vs Miami",
@@ -4778,6 +4746,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5061,11 +5030,11 @@
         },
         {
           "label": "Dallas Stars vs Winnipeg Jets",
-          "url": "https://roxiestreams.info/nhl-streams-8"
+          "url": "https://roxiestreams.info/nhl-streams-3"
         },
         {
           "label": "San Jose Sharks vs Vancouver Canucks",
-          "url": "https://roxiestreams.info/nhl-streams-9"
+          "url": "https://roxiestreams.info/nhl-streams-3"
         },
         {
           "label": "Stream Request (Discord)",
@@ -5535,138 +5504,6 @@
         }
       ]
     },
-    "https://roxiestreams.info/nhl-streams-8": {
-      "url": "https://roxiestreams.info/nhl-streams-8",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.info/nhl-streams-9": {
-      "url": "https://roxiestreams.info/nhl-streams-9",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.info/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.info/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.info/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.info/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.info/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.info/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.info/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.info/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
     "https://roxiestreams.info/fighting": {
       "url": "https://roxiestreams.info/fighting",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
@@ -5684,7 +5521,6 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "ZFN 5",
         "PFL Lyon: Lapilus vs. McKee",
         "Cacace vs. Ball",
         "East vs West XXVIII",
@@ -5735,10 +5571,6 @@
         {
           "label": "MultiView",
           "url": "https://roxiestreams.info/multiview"
-        },
-        {
-          "label": "ZFN 5",
-          "url": "https://roxiestreams.info/ppv-streams-2"
         },
         {
           "label": "PFL Lyon: Lapilus vs. McKee",
@@ -6431,12 +6263,12 @@
         },
         {
           "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/foot.m3u8",
+          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "foot.m3u8",
+          "path": "beinhk.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/soccer-streams-1",
             "Origin": "https://roxiestreams.info",
@@ -6522,7 +6354,7 @@
           "display_name": "Millwall vs Charlton Athletic - millwall.m3u8"
         },
         {
-          "label": "Stream 1",
+          "label": "Stream 2 (ES)",
           "url": "https://admin2.shadow-ran.online/dep.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/soccer-streams-6",
@@ -6542,7 +6374,30 @@
             "home": "Barcelona",
             "away": "Real Sociedad"
           },
-          "display_name": "Barcelona vs Real Sociedad - Stream 1"
+          "display_name": "Barcelona vs Real Sociedad - Stream 2 (ES)"
+        },
+        {
+          "label": "Stream 3 (EN)",
+          "url": "https://admin2.shadow-ran.online/barca.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "barca.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-6",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Barcelona vs Real Sociedad",
+          "matchup": {
+            "home": "Barcelona",
+            "away": "Real Sociedad"
+          },
+          "display_name": "Barcelona vs Real Sociedad - Stream 3 (EN)"
         },
         {
           "label": "dep.m3u8",
@@ -7189,29 +7044,6 @@
           "display_name": "Brentford vs Newcastle - tnt.m3u8"
         },
         {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "beinhk.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-7",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Milan vs Como",
-          "matchup": {
-            "home": "Milan",
-            "away": "Como"
-          },
-          "display_name": "Milan vs Como - Stream 1"
-        },
-        {
           "label": "beinhk.m3u8",
           "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
@@ -7554,12 +7386,12 @@
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
+          "event_title": "South Dakota vs South Dakota State",
           "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
+            "home": "South Dakota",
+            "away": "South Dakota State"
           },
-          "display_name": "Iowa vs Tennessee - Stream 1"
+          "display_name": "South Dakota vs South Dakota State - Stream 1"
         },
         {
           "label": "Stream 2",
@@ -7577,12 +7409,12 @@
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
+          "event_title": "South Dakota vs South Dakota State",
           "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
+            "home": "South Dakota",
+            "away": "South Dakota State"
           },
-          "display_name": "Iowa vs Tennessee - Stream 2"
+          "display_name": "South Dakota vs South Dakota State - Stream 2"
         },
         {
           "label": "ncaa.m3u8",
@@ -7600,12 +7432,12 @@
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
+          "event_title": "South Dakota vs South Dakota State",
           "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
+            "home": "South Dakota",
+            "away": "South Dakota State"
           },
-          "display_name": "Iowa vs Tennessee - ncaa.m3u8"
+          "display_name": "South Dakota vs South Dakota State - ncaa.m3u8"
         },
         {
           "label": "Stream 1",
@@ -7629,6 +7461,29 @@
             "away": "Miami"
           },
           "display_name": "Texas Tech vs Miami - Stream 1"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ncaa2alt.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ncaa-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "ncaa2alt.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ncaa-streams-2",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nfl",
+          "event_title": "Texas Tech vs Miami",
+          "matchup": {
+            "home": "Texas Tech",
+            "away": "Miami"
+          },
+          "display_name": "Texas Tech vs Miami - Stream 2"
         },
         {
           "label": "ncaa2.m3u8",
@@ -7779,9 +7634,7 @@
         "https://roxiestreams.info/nhl-streams-4",
         "https://roxiestreams.info/nhl-streams-5",
         "https://roxiestreams.info/nhl-streams-6",
-        "https://roxiestreams.info/nhl-streams-7",
-        "https://roxiestreams.info/nhl-streams-8",
-        "https://roxiestreams.info/nhl-streams-9"
+        "https://roxiestreams.info/nhl-streams-7"
       ],
       "streams": [
         {
@@ -7892,12 +7745,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Edmonton Oilers",
+          "event_title": "San Jose Sharks vs Vancouver Canucks",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Edmonton Oilers"
+            "home": "San Jose Sharks",
+            "away": "Vancouver Canucks"
           },
-          "display_name": "Utah Mammoth vs Edmonton Oilers - Stream 1"
+          "display_name": "San Jose Sharks vs Vancouver Canucks - Stream 1"
         },
         {
           "label": "nhl3.m3u8",
@@ -7915,12 +7768,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Edmonton Oilers",
+          "event_title": "San Jose Sharks vs Vancouver Canucks",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Edmonton Oilers"
+            "home": "San Jose Sharks",
+            "away": "Vancouver Canucks"
           },
-          "display_name": "Utah Mammoth vs Edmonton Oilers - nhl3.m3u8"
+          "display_name": "San Jose Sharks vs Vancouver Canucks - nhl3.m3u8"
         },
         {
           "label": "Stream 1",
@@ -8105,46 +7958,6 @@
             "away": "Minnesota Wild"
           },
           "display_name": "Montreal Canadiens vs Minnesota Wild - nhl7.m3u8"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nhl-streams-8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nhl-streams-8",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "Dallas Stars vs Winnipeg Jets",
-          "matchup": {
-            "home": "Dallas Stars",
-            "away": "Winnipeg Jets"
-          },
-          "display_name": "Dallas Stars vs Winnipeg Jets"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nhl-streams-9",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nhl-streams-9",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "San Jose Sharks vs Vancouver Canucks",
-          "matchup": {
-            "home": "San Jose Sharks",
-            "away": "Vancouver Canucks"
-          },
-          "display_name": "San Jose Sharks vs Vancouver Canucks"
         }
       ]
     },
@@ -8644,7 +8457,7 @@
       ]
     }
   },
-  "stream_count": 94,
+  "stream_count": 93,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
