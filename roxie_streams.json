@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T23:54:06+00:00",
+  "scraped_at": "2026-12-20T04:20:16+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -1389,6 +1389,29 @@
             "display_name": "Los Angeles Lakers vs Denver Nuggets - Stream 1"
           },
           {
+            "label": "Stream 2",
+            "url": "https://admin.shadow-ran.online/lakers.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nba-streams-4",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin",
+            "path": "lakers.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nba-streams-4",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nba",
+            "event_title": "Los Angeles Lakers vs Denver Nuggets",
+            "matchup": {
+              "home": "Los Angeles Lakers",
+              "away": "Denver Nuggets"
+            },
+            "display_name": "Los Angeles Lakers vs Denver Nuggets - Stream 2"
+          },
+          {
             "label": "nba4.m3u8",
             "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
             "type": "m3u8",
@@ -2010,11 +2033,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/nhl6.m3u8",
+            "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nhl-streams-6",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "nhl6.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nhl-streams-6",
@@ -2377,12 +2400,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/ncaa4.m3u8",
+            "url": "https://admin.shadow-ran.online/ppv5.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-5",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "ncaa4.m3u8",
+            "subdomain": "admin",
+            "path": "ppv5.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -2399,13 +2422,13 @@
             "display_name": "RAF 16: Chimaev vs. Evans - Stream 1"
           },
           {
-            "label": "ncaa4.m3u8",
-            "url": "https://daffodil.shadow-ran.online/ncaa4.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ppv5.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-5",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "ncaa4.m3u8",
+            "subdomain": "admin2",
+            "path": "ppv5.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -2419,7 +2442,30 @@
               "home": "RAF 16: Chimaev",
               "away": "Evans"
             },
-            "display_name": "RAF 16: Chimaev vs. Evans - ncaa4.m3u8"
+            "display_name": "RAF 16: Chimaev vs. Evans - Stream 2"
+          },
+          {
+            "label": "ppv5.m3u8",
+            "url": "https://daffodil.shadow-ran.online/ppv5.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ppv-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "ppv5.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ppv-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "fighting",
+            "event_title": "RAF 16: Chimaev vs. Evans",
+            "matchup": {
+              "home": "RAF 16: Chimaev",
+              "away": "Evans"
+            },
+            "display_name": "RAF 16: Chimaev vs. Evans - ppv5.m3u8"
           }
         ]
       }
@@ -2451,6 +2497,26 @@
             "event_title": "AEW: Worlds End",
             "matchup": null,
             "display_name": "AEW: Worlds End - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/aewalt.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/aew",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "aewalt.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/aew",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "aew",
+            "event_title": "AEW: Worlds End",
+            "matchup": null,
+            "display_name": "AEW: Worlds End - Stream 2"
           },
           {
             "label": "aew.m3u8",
@@ -2675,12 +2741,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/ncaa4.m3u8",
+            "url": "https://admin.shadow-ran.online/ppv5.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-5",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "ncaa4.m3u8",
+            "subdomain": "admin",
+            "path": "ppv5.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -2697,13 +2763,13 @@
             "display_name": "RAF 16: Chimaev vs. Evans - Stream 1"
           },
           {
-            "label": "ncaa4.m3u8",
-            "url": "https://daffodil.shadow-ran.online/ncaa4.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ppv5.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/ppv-streams-5",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "ncaa4.m3u8",
+            "subdomain": "admin2",
+            "path": "ppv5.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/ppv-streams-5",
               "Origin": "https://roxiestreams.info",
@@ -2717,7 +2783,30 @@
               "home": "RAF 16: Chimaev",
               "away": "Evans"
             },
-            "display_name": "RAF 16: Chimaev vs. Evans - ncaa4.m3u8"
+            "display_name": "RAF 16: Chimaev vs. Evans - Stream 2"
+          },
+          {
+            "label": "ppv5.m3u8",
+            "url": "https://daffodil.shadow-ran.online/ppv5.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/ppv-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "ppv5.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/ppv-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "ppv",
+            "event_title": "RAF 16: Chimaev vs. Evans",
+            "matchup": {
+              "home": "RAF 16: Chimaev",
+              "away": "Evans"
+            },
+            "display_name": "RAF 16: Chimaev vs. Evans - ppv5.m3u8"
           }
         ]
       }
@@ -4562,6 +4651,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5939,6 +6029,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -6081,6 +6172,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -7386,6 +7478,29 @@
           "display_name": "Los Angeles Lakers vs Denver Nuggets - Stream 1"
         },
         {
+          "label": "Stream 2",
+          "url": "https://admin.shadow-ran.online/lakers.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nba-streams-4",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin",
+          "path": "lakers.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nba-streams-4",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nba",
+          "event_title": "Los Angeles Lakers vs Denver Nuggets",
+          "matchup": {
+            "home": "Los Angeles Lakers",
+            "away": "Denver Nuggets"
+          },
+          "display_name": "Los Angeles Lakers vs Denver Nuggets - Stream 2"
+        },
+        {
           "label": "nba4.m3u8",
           "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
           "type": "m3u8",
@@ -7918,11 +8033,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/nhl6.m3u8",
+          "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nhl-streams-6",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "nhl6.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nhl-streams-6",
@@ -8229,12 +8344,12 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/ncaa4.m3u8",
+          "url": "https://admin.shadow-ran.online/ppv5.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-5",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "ncaa4.m3u8",
+          "subdomain": "admin",
+          "path": "ppv5.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -8251,13 +8366,13 @@
           "display_name": "RAF 16: Chimaev vs. Evans - Stream 1"
         },
         {
-          "label": "ncaa4.m3u8",
-          "url": "https://daffodil.shadow-ran.online/ncaa4.m3u8",
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ppv5.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-5",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "ncaa4.m3u8",
+          "subdomain": "admin2",
+          "path": "ppv5.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -8271,7 +8386,30 @@
             "home": "RAF 16: Chimaev",
             "away": "Evans"
           },
-          "display_name": "RAF 16: Chimaev vs. Evans - ncaa4.m3u8"
+          "display_name": "RAF 16: Chimaev vs. Evans - Stream 2"
+        },
+        {
+          "label": "ppv5.m3u8",
+          "url": "https://daffodil.shadow-ran.online/ppv5.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ppv-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "ppv5.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ppv-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "fighting",
+          "event_title": "RAF 16: Chimaev vs. Evans",
+          "matchup": {
+            "home": "RAF 16: Chimaev",
+            "away": "Evans"
+          },
+          "display_name": "RAF 16: Chimaev vs. Evans - ppv5.m3u8"
         }
       ]
     },
@@ -8305,6 +8443,26 @@
           "event_title": "AEW: Worlds End",
           "matchup": null,
           "display_name": "AEW: Worlds End - Stream 1"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/aewalt.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/aew",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "aewalt.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/aew",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "aew",
+          "event_title": "AEW: Worlds End",
+          "matchup": null,
+          "display_name": "AEW: Worlds End - Stream 2"
         },
         {
           "label": "aew.m3u8",
@@ -8505,12 +8663,12 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/ncaa4.m3u8",
+          "url": "https://admin.shadow-ran.online/ppv5.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-5",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "ncaa4.m3u8",
+          "subdomain": "admin",
+          "path": "ppv5.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -8527,13 +8685,13 @@
           "display_name": "RAF 16: Chimaev vs. Evans - Stream 1"
         },
         {
-          "label": "ncaa4.m3u8",
-          "url": "https://daffodil.shadow-ran.online/ncaa4.m3u8",
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ppv5.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/ppv-streams-5",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "ncaa4.m3u8",
+          "subdomain": "admin2",
+          "path": "ppv5.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/ppv-streams-5",
             "Origin": "https://roxiestreams.info",
@@ -8547,12 +8705,35 @@
             "home": "RAF 16: Chimaev",
             "away": "Evans"
           },
-          "display_name": "RAF 16: Chimaev vs. Evans - ncaa4.m3u8"
+          "display_name": "RAF 16: Chimaev vs. Evans - Stream 2"
+        },
+        {
+          "label": "ppv5.m3u8",
+          "url": "https://daffodil.shadow-ran.online/ppv5.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/ppv-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "ppv5.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/ppv-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "ppv",
+          "event_title": "RAF 16: Chimaev vs. Evans",
+          "matchup": {
+            "home": "RAF 16: Chimaev",
+            "away": "Evans"
+          },
+          "display_name": "RAF 16: Chimaev vs. Evans - ppv5.m3u8"
         }
       ]
     }
   },
-  "stream_count": 95,
+  "stream_count": 99,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
