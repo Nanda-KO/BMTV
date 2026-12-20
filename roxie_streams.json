@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T10:17:49+00:00",
+  "scraped_at": "2026-12-20T15:43:38+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -597,6 +597,29 @@
         "page": "https://roxiestreams.info/soccer-streams-5",
         "streams": [
           {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/everton.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "everton.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Brighton vs Ipswich Town",
+            "matchup": {
+              "home": "Brighton",
+              "away": "Ipswich Town"
+            },
+            "display_name": "Brighton vs Ipswich Town - Stream 1"
+          },
+          {
             "label": "Stream 2",
             "url": "https://admin2.shadow-ran.online/usa.m3u8",
             "type": "m3u8",
@@ -618,6 +641,29 @@
               "away": "Ipswich Town"
             },
             "display_name": "Brighton vs Ipswich Town - Stream 2"
+          },
+          {
+            "label": "everton.m3u8",
+            "url": "https://daffodil.shadow-ran.online/everton.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "everton.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-5",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Brighton vs Ipswich Town",
+            "matchup": {
+              "home": "Brighton",
+              "away": "Ipswich Town"
+            },
+            "display_name": "Brighton vs Ipswich Town - everton.m3u8"
           }
         ]
       },
@@ -652,29 +698,6 @@
               "away": "Everton"
             },
             "display_name": "Nottingham Forest vs Everton - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/everton.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/soccer-streams-6",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "everton.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/soccer-streams-6",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Nottingham Forest vs Everton",
-            "matchup": {
-              "home": "Nottingham Forest",
-              "away": "Everton"
-            },
-            "display_name": "Nottingham Forest vs Everton - Stream 2"
           },
           {
             "label": "now.m3u8",
@@ -7063,6 +7086,29 @@
           "display_name": "Lens vs Reipertswiller - beines.m3u8"
         },
         {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/everton.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "everton.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Brighton vs Ipswich Town",
+          "matchup": {
+            "home": "Brighton",
+            "away": "Ipswich Town"
+          },
+          "display_name": "Brighton vs Ipswich Town - Stream 1"
+        },
+        {
           "label": "Stream 2",
           "url": "https://admin2.shadow-ran.online/usa.m3u8",
           "type": "m3u8",
@@ -7086,6 +7132,29 @@
           "display_name": "Brighton vs Ipswich Town - Stream 2"
         },
         {
+          "label": "everton.m3u8",
+          "url": "https://daffodil.shadow-ran.online/everton.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "everton.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-5",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Brighton vs Ipswich Town",
+          "matchup": {
+            "home": "Brighton",
+            "away": "Ipswich Town"
+          },
+          "display_name": "Brighton vs Ipswich Town - everton.m3u8"
+        },
+        {
           "label": "Stream 1",
           "url": "https://admin2.shadow-ran.online/now.m3u8",
           "type": "m3u8",
@@ -7107,29 +7176,6 @@
             "away": "Everton"
           },
           "display_name": "Nottingham Forest vs Everton - Stream 1"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/everton.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/soccer-streams-6",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "everton.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/soccer-streams-6",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Nottingham Forest vs Everton",
-          "matchup": {
-            "home": "Nottingham Forest",
-            "away": "Everton"
-          },
-          "display_name": "Nottingham Forest vs Everton - Stream 2"
         },
         {
           "label": "now.m3u8",
@@ -8861,7 +8907,7 @@
       ]
     }
   },
-  "stream_count": 95,
+  "stream_count": 96,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
