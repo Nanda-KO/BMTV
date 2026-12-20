@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T19:38:19+00:00",
+  "scraped_at": "2026-12-20T22:52:30+00:00",
   "base_url": "https://roxiestreams.info",
   "domains": [
     "shadow-ran.online"
@@ -531,6 +531,54 @@
         ]
       },
       {
+        "title": "Carlos Tevez Farewell Match",
+        "sport": "soccer",
+        "matchup": null,
+        "page": "https://roxiestreams.info/soccer-streams-15",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/farewellmatch.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-15",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "farewellmatch.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-15",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Carlos Tevez Farewell Match",
+            "matchup": null,
+            "display_name": "Carlos Tevez Farewell Match - Stream 1"
+          },
+          {
+            "label": "farewellmatch.m3u8",
+            "url": "https://daffodil.shadow-ran.online/farewellmatch.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/soccer-streams-15",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "farewellmatch.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/soccer-streams-15",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Carlos Tevez Farewell Match",
+            "matchup": null,
+            "display_name": "Carlos Tevez Farewell Match - farewellmatch.m3u8"
+          }
+        ]
+      },
+      {
         "title": "Lens vs Reipertswiller",
         "sport": "soccer",
         "matchup": {
@@ -1045,29 +1093,6 @@
             "display_name": "Utah Jazz vs Cleveland Cavaliers - Stream 1"
           },
           {
-            "label": "Stream 2",
-            "url": "https://admin.shadow-ran.online/lakers.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nba-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "lakers.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nba-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Utah Jazz vs Cleveland Cavaliers",
-            "matchup": {
-              "home": "Utah Jazz",
-              "away": "Cleveland Cavaliers"
-            },
-            "display_name": "Utah Jazz vs Cleveland Cavaliers - Stream 2"
-          },
-          {
             "label": "nba4.m3u8",
             "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
             "type": "m3u8",
@@ -1446,13 +1471,13 @@
         "page": "https://roxiestreams.info/nfl-streams-10",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://temp2.shadow-ran.online/nfl10.m3u8",
+            "label": "Stream 3",
+            "url": "https://temp2.shadow-ran.online/nfl3.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-10",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "temp2",
-            "path": "nfl10.m3u8",
+            "path": "nfl3.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-10",
               "Origin": "https://roxiestreams.info",
@@ -1466,53 +1491,7 @@
               "home": "Denver Broncos",
               "away": "Las Vegas Raiders"
             },
-            "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/chargers.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-10",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "chargers.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-10",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Denver Broncos vs Las Vegas Raiders",
-            "matchup": {
-              "home": "Denver Broncos",
-              "away": "Las Vegas Raiders"
-            },
-            "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 2"
-          },
-          {
-            "label": "nfl10.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nfl10.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-10",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nfl10.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-10",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Denver Broncos vs Las Vegas Raiders",
-            "matchup": {
-              "home": "Denver Broncos",
-              "away": "Las Vegas Raiders"
-            },
-            "display_name": "Denver Broncos vs Las Vegas Raiders - nfl10.m3u8"
+            "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 3"
           }
         ]
       },
@@ -1527,12 +1506,12 @@
         "streams": [
           {
             "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/nfl.m3u8",
+            "url": "https://admin2.shadow-ran.online/nfl4.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-11",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "nfl.m3u8",
+            "path": "nfl4.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-11",
               "Origin": "https://roxiestreams.info",
@@ -1549,13 +1528,36 @@
             "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 2"
           },
           {
-            "label": "Stream 4",
-            "url": "https://temp2.shadow-ran.online/ctv.m3u8",
+            "label": "Stream 3",
+            "url": "https://admin2.shadow-ran.online/nfl3.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-11",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp2",
-            "path": "ctv.m3u8",
+            "subdomain": "admin2",
+            "path": "nfl3.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nfl-streams-11",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "Dallas Cowboys vs Los Angeles Rams",
+            "matchup": {
+              "home": "Dallas Cowboys",
+              "away": "Los Angeles Rams"
+            },
+            "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 3"
+          },
+          {
+            "label": "Stream 4",
+            "url": "https://admin.shadow-ran.online/nfl2.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nfl-streams-11",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin",
+            "path": "nfl2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-11",
               "Origin": "https://roxiestreams.info",
@@ -1570,6 +1572,29 @@
               "away": "Los Angeles Rams"
             },
             "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 4"
+          },
+          {
+            "label": "nfl4.m3u8",
+            "url": "https://daffodil.shadow-ran.online/nfl4.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.info/nfl-streams-11",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "nfl4.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.info/nfl-streams-11",
+              "Origin": "https://roxiestreams.info",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "Dallas Cowboys vs Los Angeles Rams",
+            "matchup": {
+              "home": "Dallas Cowboys",
+              "away": "Los Angeles Rams"
+            },
+            "display_name": "Dallas Cowboys vs Los Angeles Rams - nfl4.m3u8"
           }
         ]
       },
@@ -1583,36 +1608,13 @@
         "page": "https://roxiestreams.info/nfl-streams-12",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nfl2.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/abbiecadabri.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-12",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "nfl2.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-12",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Detroit Lions vs Minnesota Vikings",
-            "matchup": {
-              "home": "Detroit Lions",
-              "away": "Minnesota Vikings"
-            },
-            "display_name": "Detroit Lions vs Minnesota Vikings - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://temp2.shadow-ran.online/nfl4.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-12",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp2",
-            "path": "nfl4.m3u8",
+            "path": "abbiecadabri.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-12",
               "Origin": "https://roxiestreams.info",
@@ -1630,12 +1632,12 @@
           },
           {
             "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/nfl3.m3u8",
+            "url": "https://admin2.shadow-ran.online/now.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-12",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "nfl3.m3u8",
+            "path": "now.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-12",
               "Origin": "https://roxiestreams.info",
@@ -1652,13 +1654,13 @@
             "display_name": "Detroit Lions vs Minnesota Vikings - Stream 3"
           },
           {
-            "label": "nfl2.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nfl2.m3u8",
+            "label": "abbiecadabri.m3u8",
+            "url": "https://daffodil.shadow-ran.online/abbiecadabri.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-12",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "nfl2.m3u8",
+            "path": "abbiecadabri.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-12",
               "Origin": "https://roxiestreams.info",
@@ -1672,7 +1674,7 @@
               "home": "Detroit Lions",
               "away": "Minnesota Vikings"
             },
-            "display_name": "Detroit Lions vs Minnesota Vikings - nfl2.m3u8"
+            "display_name": "Detroit Lions vs Minnesota Vikings - abbiecadabri.m3u8"
           }
         ]
       },
@@ -1686,12 +1688,12 @@
         "page": "https://roxiestreams.info/nfl-streams-2",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/nfl2.m3u8",
+            "label": "nfl2.m3u8",
+            "url": "https://daffodil.shadow-ran.online/nfl2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.info/nfl-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "daffodil",
             "path": "nfl2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.info/nfl-streams-2",
@@ -1706,7 +1708,7 @@
               "home": "Indianapolis Colts",
               "away": "Tennessee Titans"
             },
-            "display_name": "Indianapolis Colts vs Tennessee Titans - Stream 1"
+            "display_name": "Indianapolis Colts vs Tennessee Titans - nfl2.m3u8"
           }
         ]
       },
@@ -1719,29 +1721,6 @@
         },
         "page": "https://roxiestreams.info/nfl-streams-3",
         "streams": [
-          {
-            "label": "Stream 2",
-            "url": "https://temp2.shadow-ran.online/nfl3.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp2",
-            "path": "nfl3.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-3",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Cleveland Browns vs New York Giants",
-            "matchup": {
-              "home": "Cleveland Browns",
-              "away": "New York Giants"
-            },
-            "display_name": "Cleveland Browns vs New York Giants - Stream 2"
-          },
           {
             "label": "nfl3.m3u8",
             "url": "https://daffodil.shadow-ran.online/nfl3.m3u8",
@@ -1777,29 +1756,6 @@
         "page": "https://roxiestreams.info/nfl-streams-4",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nfl4.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "nfl4.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Baltimore Ravens vs Pittsburgh Steelers",
-            "matchup": {
-              "home": "Baltimore Ravens",
-              "away": "Pittsburgh Steelers"
-            },
-            "display_name": "Baltimore Ravens vs Pittsburgh Steelers - Stream 1"
-          },
-          {
             "label": "Stream 2",
             "url": "https://admin.shadow-ran.online/nfl4.m3u8",
             "type": "m3u8",
@@ -1821,29 +1777,6 @@
               "away": "Pittsburgh Steelers"
             },
             "display_name": "Baltimore Ravens vs Pittsburgh Steelers - Stream 2"
-          },
-          {
-            "label": "nfl4.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nfl4.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.info/nfl-streams-4",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nfl4.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.info/nfl-streams-4",
-              "Origin": "https://roxiestreams.info",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Baltimore Ravens vs Pittsburgh Steelers",
-            "matchup": {
-              "home": "Baltimore Ravens",
-              "away": "Pittsburgh Steelers"
-            },
-            "display_name": "Baltimore Ravens vs Pittsburgh Steelers - nfl4.m3u8"
           }
         ]
       },
@@ -2902,6 +2835,7 @@
         "Atalanta vs Napoli",
         "Lens vs Reipertswiller",
         "Deportivo La Coruña vs Real Madrid",
+        "Carlos Tevez Farewell Match",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -3028,6 +2962,10 @@
         {
           "label": "Deportivo La Coruña vs Real Madrid",
           "url": "https://roxiestreams.info/soccer-streams-3"
+        },
+        {
+          "label": "Carlos Tevez Farewell Match",
+          "url": "https://roxiestreams.info/soccer-streams-15"
         },
         {
           "label": "Stream Request (Discord)",
@@ -3520,6 +3458,73 @@
         "Stream 1 (PC)",
         "Stream 2",
         "Stream 3",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.info/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.info/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.info/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.info/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.info/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.info/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.info/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.info/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.info/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.info/soccer-streams-15": {
+      "url": "https://roxiestreams.info/soccer-streams-15",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -4301,7 +4306,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -4890,8 +4894,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
         "Stream 2",
+        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5026,7 +5031,7 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
         "Stream 2",
         "Stream 3",
         "Switch to Chatango",
@@ -6746,6 +6751,7 @@
         "https://roxiestreams.info/soccer-streams-12",
         "https://roxiestreams.info/soccer-streams-13",
         "https://roxiestreams.info/soccer-streams-14",
+        "https://roxiestreams.info/soccer-streams-15",
         "https://roxiestreams.info/soccer-streams-4",
         "https://roxiestreams.info/soccer-streams-5",
         "https://roxiestreams.info/soccer-streams-6",
@@ -7165,6 +7171,46 @@
             "away": "Napoli"
           },
           "display_name": "Atalanta vs Napoli - golazo.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/farewellmatch.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-15",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "farewellmatch.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-15",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Carlos Tevez Farewell Match",
+          "matchup": null,
+          "display_name": "Carlos Tevez Farewell Match - Stream 1"
+        },
+        {
+          "label": "farewellmatch.m3u8",
+          "url": "https://daffodil.shadow-ran.online/farewellmatch.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/soccer-streams-15",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "farewellmatch.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/soccer-streams-15",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Carlos Tevez Farewell Match",
+          "matchup": null,
+          "display_name": "Carlos Tevez Farewell Match - farewellmatch.m3u8"
         },
         {
           "label": "Stream 2 (ES)",
@@ -7604,29 +7650,6 @@
           "display_name": "Utah Jazz vs Cleveland Cavaliers - Stream 1"
         },
         {
-          "label": "Stream 2",
-          "url": "https://admin.shadow-ran.online/lakers.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nba-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "lakers.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nba-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Utah Jazz vs Cleveland Cavaliers",
-          "matchup": {
-            "home": "Utah Jazz",
-            "away": "Cleveland Cavaliers"
-          },
-          "display_name": "Utah Jazz vs Cleveland Cavaliers - Stream 2"
-        },
-        {
           "label": "nba4.m3u8",
           "url": "https://daffodil.shadow-ran.online/nba4.m3u8",
           "type": "m3u8",
@@ -7945,13 +7968,13 @@
           "display_name": "Miami Dolphins vs Green Bay Packers - nfl.m3u8"
         },
         {
-          "label": "Stream 1",
-          "url": "https://temp2.shadow-ran.online/nfl10.m3u8",
+          "label": "Stream 3",
+          "url": "https://temp2.shadow-ran.online/nfl3.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-10",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "temp2",
-          "path": "nfl10.m3u8",
+          "path": "nfl3.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-10",
             "Origin": "https://roxiestreams.info",
@@ -7965,62 +7988,16 @@
             "home": "Denver Broncos",
             "away": "Las Vegas Raiders"
           },
-          "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 1"
+          "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 3"
         },
         {
           "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/chargers.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "chargers.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-10",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Denver Broncos vs Las Vegas Raiders",
-          "matchup": {
-            "home": "Denver Broncos",
-            "away": "Las Vegas Raiders"
-          },
-          "display_name": "Denver Broncos vs Las Vegas Raiders - Stream 2"
-        },
-        {
-          "label": "nfl10.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nfl10.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nfl10.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-10",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Denver Broncos vs Las Vegas Raiders",
-          "matchup": {
-            "home": "Denver Broncos",
-            "away": "Las Vegas Raiders"
-          },
-          "display_name": "Denver Broncos vs Las Vegas Raiders - nfl10.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/nfl.m3u8",
+          "url": "https://admin2.shadow-ran.online/nfl4.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-11",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "nfl.m3u8",
+          "path": "nfl4.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-11",
             "Origin": "https://roxiestreams.info",
@@ -8037,13 +8014,36 @@
           "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 2"
         },
         {
-          "label": "Stream 4",
-          "url": "https://temp2.shadow-ran.online/ctv.m3u8",
+          "label": "Stream 3",
+          "url": "https://admin2.shadow-ran.online/nfl3.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-11",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp2",
-          "path": "ctv.m3u8",
+          "subdomain": "admin2",
+          "path": "nfl3.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.info/nfl-streams-11",
+            "Origin": "https://roxiestreams.info",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nfl",
+          "event_title": "Dallas Cowboys vs Los Angeles Rams",
+          "matchup": {
+            "home": "Dallas Cowboys",
+            "away": "Los Angeles Rams"
+          },
+          "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 3"
+        },
+        {
+          "label": "Stream 4",
+          "url": "https://admin.shadow-ran.online/nfl2.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.info/nfl-streams-11",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin",
+          "path": "nfl2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-11",
             "Origin": "https://roxiestreams.info",
@@ -8060,36 +8060,36 @@
           "display_name": "Dallas Cowboys vs Los Angeles Rams - Stream 4"
         },
         {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nfl2.m3u8",
+          "label": "nfl4.m3u8",
+          "url": "https://daffodil.shadow-ran.online/nfl4.m3u8",
           "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-12",
+          "source_page": "https://roxiestreams.info/nfl-streams-11",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nfl2.m3u8",
+          "subdomain": "daffodil",
+          "path": "nfl4.m3u8",
           "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-12",
+            "Referer": "https://roxiestreams.info/nfl-streams-11",
             "Origin": "https://roxiestreams.info",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "Accept": "*/*"
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Detroit Lions vs Minnesota Vikings",
+          "event_title": "Dallas Cowboys vs Los Angeles Rams",
           "matchup": {
-            "home": "Detroit Lions",
-            "away": "Minnesota Vikings"
+            "home": "Dallas Cowboys",
+            "away": "Los Angeles Rams"
           },
-          "display_name": "Detroit Lions vs Minnesota Vikings - Stream 1"
+          "display_name": "Dallas Cowboys vs Los Angeles Rams - nfl4.m3u8"
         },
         {
           "label": "Stream 2",
-          "url": "https://temp2.shadow-ran.online/nfl4.m3u8",
+          "url": "https://admin2.shadow-ran.online/abbiecadabri.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-12",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp2",
-          "path": "nfl4.m3u8",
+          "subdomain": "admin2",
+          "path": "abbiecadabri.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-12",
             "Origin": "https://roxiestreams.info",
@@ -8107,12 +8107,12 @@
         },
         {
           "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/nfl3.m3u8",
+          "url": "https://admin2.shadow-ran.online/now.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-12",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "nfl3.m3u8",
+          "path": "now.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-12",
             "Origin": "https://roxiestreams.info",
@@ -8129,13 +8129,13 @@
           "display_name": "Detroit Lions vs Minnesota Vikings - Stream 3"
         },
         {
-          "label": "nfl2.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nfl2.m3u8",
+          "label": "abbiecadabri.m3u8",
+          "url": "https://daffodil.shadow-ran.online/abbiecadabri.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-12",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "nfl2.m3u8",
+          "path": "abbiecadabri.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-12",
             "Origin": "https://roxiestreams.info",
@@ -8149,15 +8149,15 @@
             "home": "Detroit Lions",
             "away": "Minnesota Vikings"
           },
-          "display_name": "Detroit Lions vs Minnesota Vikings - nfl2.m3u8"
+          "display_name": "Detroit Lions vs Minnesota Vikings - abbiecadabri.m3u8"
         },
         {
-          "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/nfl2.m3u8",
+          "label": "nfl2.m3u8",
+          "url": "https://daffodil.shadow-ran.online/nfl2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.info/nfl-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "daffodil",
           "path": "nfl2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.info/nfl-streams-2",
@@ -8172,30 +8172,7 @@
             "home": "Indianapolis Colts",
             "away": "Tennessee Titans"
           },
-          "display_name": "Indianapolis Colts vs Tennessee Titans - Stream 1"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://temp2.shadow-ran.online/nfl3.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp2",
-          "path": "nfl3.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-3",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Cleveland Browns vs New York Giants",
-          "matchup": {
-            "home": "Cleveland Browns",
-            "away": "New York Giants"
-          },
-          "display_name": "Cleveland Browns vs New York Giants - Stream 2"
+          "display_name": "Indianapolis Colts vs Tennessee Titans - nfl2.m3u8"
         },
         {
           "label": "nfl3.m3u8",
@@ -8221,29 +8198,6 @@
           "display_name": "Cleveland Browns vs New York Giants - nfl3.m3u8"
         },
         {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nfl4.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "nfl4.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Baltimore Ravens vs Pittsburgh Steelers",
-          "matchup": {
-            "home": "Baltimore Ravens",
-            "away": "Pittsburgh Steelers"
-          },
-          "display_name": "Baltimore Ravens vs Pittsburgh Steelers - Stream 1"
-        },
-        {
           "label": "Stream 2",
           "url": "https://admin.shadow-ran.online/nfl4.m3u8",
           "type": "m3u8",
@@ -8265,29 +8219,6 @@
             "away": "Pittsburgh Steelers"
           },
           "display_name": "Baltimore Ravens vs Pittsburgh Steelers - Stream 2"
-        },
-        {
-          "label": "nfl4.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nfl4.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.info/nfl-streams-4",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nfl4.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.info/nfl-streams-4",
-            "Origin": "https://roxiestreams.info",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Baltimore Ravens vs Pittsburgh Steelers",
-          "matchup": {
-            "home": "Baltimore Ravens",
-            "away": "Pittsburgh Steelers"
-          },
-          "display_name": "Baltimore Ravens vs Pittsburgh Steelers - nfl4.m3u8"
         },
         {
           "label": "Stream 1",
@@ -9149,7 +9080,7 @@
       ]
     }
   },
-  "stream_count": 101,
+  "stream_count": 98,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]

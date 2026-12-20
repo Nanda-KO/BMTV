@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-20T19:38:19+00:00
+# RoxieStreams Playlist - generated 2026-12-20T22:52:30+00:00
 # Source: https://roxiestreams.info
 
 #EXTINF:-1 tvg-name="Torino vs Cagliari - Stream 1" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - Stream 1
@@ -164,6 +164,24 @@ https://admin2.shadow-ran.online/golazo.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/soccer-streams-14","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/golazo.m3u8
 
+#EXTINF:-1 tvg-name="Carlos Tevez Farewell Match - Stream 1" group-title="SOCCER - Carlos Tevez Farewell Match",Carlos Tevez Farewell Match - Stream 1
+#EXTGRP:SOCCER - Carlos Tevez Farewell Match
+#EXTDESC:Carlos Tevez Farewell Match
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fsoccer-streams-15&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/soccer-streams-15","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/farewellmatch.m3u8
+
+#EXTINF:-1 tvg-name="Carlos Tevez Farewell Match - farewellmatch.m3u8" group-title="SOCCER - Carlos Tevez Farewell Match",Carlos Tevez Farewell Match - farewellmatch.m3u8
+#EXTGRP:SOCCER - Carlos Tevez Farewell Match
+#EXTDESC:Carlos Tevez Farewell Match
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fsoccer-streams-15&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/soccer-streams-15","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/farewellmatch.m3u8
+
 #EXTINF:-1 tvg-name="Lens vs Reipertswiller - Stream 2 (ES)" group-title="SOCCER - Lens vs Reipertswiller",Lens vs Reipertswiller - Stream 2 (ES)
 #EXTGRP:SOCCER - Lens vs Reipertswiller
 #EXTDESC:Lens vs Reipertswiller
@@ -326,15 +344,6 @@ https://daffodil.shadow-ran.online/nba3.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-4","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/nba4.m3u8
 
-#EXTINF:-1 tvg-name="Utah Jazz vs Cleveland Cavaliers - Stream 2" group-title="NBA - Utah Jazz vs Cleveland Cavaliers",Utah Jazz vs Cleveland Cavaliers - Stream 2
-#EXTGRP:NBA - Utah Jazz vs Cleveland Cavaliers
-#EXTDESC:Utah Jazz vs Cleveland Cavaliers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnba-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-4","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/lakers.m3u8
-
 #EXTINF:-1 tvg-name="Utah Jazz vs Cleveland Cavaliers - nba4.m3u8" group-title="NBA - Utah Jazz vs Cleveland Cavaliers",Utah Jazz vs Cleveland Cavaliers - nba4.m3u8
 #EXTGRP:NBA - Utah Jazz vs Cleveland Cavaliers
 #EXTDESC:Utah Jazz vs Cleveland Cavaliers
@@ -452,32 +461,14 @@ https://temp2.shadow-ran.online/nfl.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nfl.m3u8
 
-#EXTINF:-1 tvg-name="Denver Broncos vs Las Vegas Raiders - Stream 1" group-title="NFL - Denver Broncos vs Las Vegas Raiders",Denver Broncos vs Las Vegas Raiders - Stream 1
+#EXTINF:-1 tvg-name="Denver Broncos vs Las Vegas Raiders - Stream 3" group-title="NFL - Denver Broncos vs Las Vegas Raiders",Denver Broncos vs Las Vegas Raiders - Stream 3
 #EXTGRP:NFL - Denver Broncos vs Las Vegas Raiders
 #EXTDESC:Denver Broncos vs Las Vegas Raiders
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-10","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://temp2.shadow-ran.online/nfl10.m3u8
-
-#EXTINF:-1 tvg-name="Denver Broncos vs Las Vegas Raiders - Stream 2" group-title="NFL - Denver Broncos vs Las Vegas Raiders",Denver Broncos vs Las Vegas Raiders - Stream 2
-#EXTGRP:NFL - Denver Broncos vs Las Vegas Raiders
-#EXTDESC:Denver Broncos vs Las Vegas Raiders
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-10","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/chargers.m3u8
-
-#EXTINF:-1 tvg-name="Denver Broncos vs Las Vegas Raiders - nfl10.m3u8" group-title="NFL - Denver Broncos vs Las Vegas Raiders",Denver Broncos vs Las Vegas Raiders - nfl10.m3u8
-#EXTGRP:NFL - Denver Broncos vs Las Vegas Raiders
-#EXTDESC:Denver Broncos vs Las Vegas Raiders
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-10","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nfl10.m3u8
+https://temp2.shadow-ran.online/nfl3.m3u8
 
 #EXTINF:-1 tvg-name="Dallas Cowboys vs Los Angeles Rams - Stream 2" group-title="NFL - Dallas Cowboys vs Los Angeles Rams",Dallas Cowboys vs Los Angeles Rams - Stream 2
 #EXTGRP:NFL - Dallas Cowboys vs Los Angeles Rams
@@ -486,7 +477,16 @@ https://daffodil.shadow-ran.online/nfl10.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-11","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nfl.m3u8
+https://admin2.shadow-ran.online/nfl4.m3u8
+
+#EXTINF:-1 tvg-name="Dallas Cowboys vs Los Angeles Rams - Stream 3" group-title="NFL - Dallas Cowboys vs Los Angeles Rams",Dallas Cowboys vs Los Angeles Rams - Stream 3
+#EXTGRP:NFL - Dallas Cowboys vs Los Angeles Rams
+#EXTDESC:Dallas Cowboys vs Los Angeles Rams
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-11","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/nfl3.m3u8
 
 #EXTINF:-1 tvg-name="Dallas Cowboys vs Los Angeles Rams - Stream 4" group-title="NFL - Dallas Cowboys vs Los Angeles Rams",Dallas Cowboys vs Los Angeles Rams - Stream 4
 #EXTGRP:NFL - Dallas Cowboys vs Los Angeles Rams
@@ -495,16 +495,16 @@ https://admin2.shadow-ran.online/nfl.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-11","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://temp2.shadow-ran.online/ctv.m3u8
+https://admin.shadow-ran.online/nfl2.m3u8
 
-#EXTINF:-1 tvg-name="Detroit Lions vs Minnesota Vikings - Stream 1" group-title="NFL - Detroit Lions vs Minnesota Vikings",Detroit Lions vs Minnesota Vikings - Stream 1
-#EXTGRP:NFL - Detroit Lions vs Minnesota Vikings
-#EXTDESC:Detroit Lions vs Minnesota Vikings
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-12
+#EXTINF:-1 tvg-name="Dallas Cowboys vs Los Angeles Rams - nfl4.m3u8" group-title="NFL - Dallas Cowboys vs Los Angeles Rams",Dallas Cowboys vs Los Angeles Rams - nfl4.m3u8
+#EXTGRP:NFL - Dallas Cowboys vs Los Angeles Rams
+#EXTDESC:Dallas Cowboys vs Los Angeles Rams
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-12","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nfl2.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-11","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/nfl4.m3u8
 
 #EXTINF:-1 tvg-name="Detroit Lions vs Minnesota Vikings - Stream 2" group-title="NFL - Detroit Lions vs Minnesota Vikings",Detroit Lions vs Minnesota Vikings - Stream 2
 #EXTGRP:NFL - Detroit Lions vs Minnesota Vikings
@@ -513,7 +513,7 @@ https://admin2.shadow-ran.online/nfl2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-12","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://temp2.shadow-ran.online/nfl4.m3u8
+https://admin2.shadow-ran.online/abbiecadabri.m3u8
 
 #EXTINF:-1 tvg-name="Detroit Lions vs Minnesota Vikings - Stream 3" group-title="NFL - Detroit Lions vs Minnesota Vikings",Detroit Lions vs Minnesota Vikings - Stream 3
 #EXTGRP:NFL - Detroit Lions vs Minnesota Vikings
@@ -522,34 +522,25 @@ https://temp2.shadow-ran.online/nfl4.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-12","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nfl3.m3u8
+https://admin2.shadow-ran.online/now.m3u8
 
-#EXTINF:-1 tvg-name="Detroit Lions vs Minnesota Vikings - nfl2.m3u8" group-title="NFL - Detroit Lions vs Minnesota Vikings",Detroit Lions vs Minnesota Vikings - nfl2.m3u8
+#EXTINF:-1 tvg-name="Detroit Lions vs Minnesota Vikings - abbiecadabri.m3u8" group-title="NFL - Detroit Lions vs Minnesota Vikings",Detroit Lions vs Minnesota Vikings - abbiecadabri.m3u8
 #EXTGRP:NFL - Detroit Lions vs Minnesota Vikings
 #EXTDESC:Detroit Lions vs Minnesota Vikings
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-12","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nfl2.m3u8
+https://daffodil.shadow-ran.online/abbiecadabri.m3u8
 
-#EXTINF:-1 tvg-name="Indianapolis Colts vs Tennessee Titans - Stream 1" group-title="NFL - Indianapolis Colts vs Tennessee Titans",Indianapolis Colts vs Tennessee Titans - Stream 1
+#EXTINF:-1 tvg-name="Indianapolis Colts vs Tennessee Titans - nfl2.m3u8" group-title="NFL - Indianapolis Colts vs Tennessee Titans",Indianapolis Colts vs Tennessee Titans - nfl2.m3u8
 #EXTGRP:NFL - Indianapolis Colts vs Tennessee Titans
 #EXTDESC:Indianapolis Colts vs Tennessee Titans
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-2","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/nfl2.m3u8
-
-#EXTINF:-1 tvg-name="Cleveland Browns vs New York Giants - Stream 2" group-title="NFL - Cleveland Browns vs New York Giants",Cleveland Browns vs New York Giants - Stream 2
-#EXTGRP:NFL - Cleveland Browns vs New York Giants
-#EXTDESC:Cleveland Browns vs New York Giants
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-3","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://temp2.shadow-ran.online/nfl3.m3u8
+https://daffodil.shadow-ran.online/nfl2.m3u8
 
 #EXTINF:-1 tvg-name="Cleveland Browns vs New York Giants - nfl3.m3u8" group-title="NFL - Cleveland Browns vs New York Giants",Cleveland Browns vs New York Giants - nfl3.m3u8
 #EXTGRP:NFL - Cleveland Browns vs New York Giants
@@ -560,15 +551,6 @@ https://temp2.shadow-ran.online/nfl3.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-3","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nfl3.m3u8
 
-#EXTINF:-1 tvg-name="Baltimore Ravens vs Pittsburgh Steelers - Stream 1" group-title="NFL - Baltimore Ravens vs Pittsburgh Steelers",Baltimore Ravens vs Pittsburgh Steelers - Stream 1
-#EXTGRP:NFL - Baltimore Ravens vs Pittsburgh Steelers
-#EXTDESC:Baltimore Ravens vs Pittsburgh Steelers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-4","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nfl4.m3u8
-
 #EXTINF:-1 tvg-name="Baltimore Ravens vs Pittsburgh Steelers - Stream 2" group-title="NFL - Baltimore Ravens vs Pittsburgh Steelers",Baltimore Ravens vs Pittsburgh Steelers - Stream 2
 #EXTGRP:NFL - Baltimore Ravens vs Pittsburgh Steelers
 #EXTDESC:Baltimore Ravens vs Pittsburgh Steelers
@@ -577,15 +559,6 @@ https://admin2.shadow-ran.online/nfl4.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-4","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin.shadow-ran.online/nfl4.m3u8
-
-#EXTINF:-1 tvg-name="Baltimore Ravens vs Pittsburgh Steelers - nfl4.m3u8" group-title="NFL - Baltimore Ravens vs Pittsburgh Steelers",Baltimore Ravens vs Pittsburgh Steelers - nfl4.m3u8
-#EXTGRP:NFL - Baltimore Ravens vs Pittsburgh Steelers
-#EXTDESC:Baltimore Ravens vs Pittsburgh Steelers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-4","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nfl4.m3u8
 
 #EXTINF:-1 tvg-name="New Orleans Saints vs Tampa Bay Buccaneers - Stream 1" group-title="NFL - New Orleans Saints vs Tampa Bay Buccaneers",New Orleans Saints vs Tampa Bay Buccaneers - Stream 1
 #EXTGRP:NFL - New Orleans Saints vs Tampa Bay Buccaneers
