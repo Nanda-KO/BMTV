@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-20T22:52:30+00:00
+# RoxieStreams Playlist - generated 2026-12-21T01:51:45+00:00
 # Source: https://roxiestreams.info
 
 #EXTINF:-1 tvg-name="Torino vs Cagliari - Stream 1" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - Stream 1
@@ -416,6 +416,15 @@ https://daffodil.shadow-ran.online/nba7.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-8","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/nba8.m3u8
 
+#EXTINF:-1 tvg-name="Detroit Pistons vs Boston Celtics - Stream 2" group-title="NBA - Detroit Pistons vs Boston Celtics",Detroit Pistons vs Boston Celtics - Stream 2
+#EXTGRP:NBA - Detroit Pistons vs Boston Celtics
+#EXTDESC:Detroit Pistons vs Boston Celtics
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnba-streams-8&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-8","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/nba8alt.m3u8
+
 #EXTINF:-1 tvg-name="Detroit Pistons vs Boston Celtics - nba8.m3u8" group-title="NBA - Detroit Pistons vs Boston Celtics",Detroit Pistons vs Boston Celtics - nba8.m3u8
 #EXTGRP:NBA - Detroit Pistons vs Boston Celtics
 #EXTDESC:Detroit Pistons vs Boston Celtics
@@ -792,7 +801,7 @@ https://daffodil.shadow-ran.online/nhl6.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnhl-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nhl-streams-7","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nhl7.m3u8
+https://admin.shadow-ran.online/nhl7.m3u8
 
 #EXTINF:-1 tvg-name="New York Rangers vs New York Islanders - nhl7.m3u8" group-title="NHL - New York Rangers vs New York Islanders",New York Rangers vs New York Islanders - nhl7.m3u8
 #EXTGRP:NHL - New York Rangers vs New York Islanders
