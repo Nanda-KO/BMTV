@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-21T18:09:48+00:00
+# RoxieStreams Playlist - generated 2026-12-22T00:40:34+00:00
 # Source: https://roxiestreams.info
 
 #EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab - Stream 1" group-title="SOCCER - Al Ittihad vs Al Shabab",Al Ittihad vs Al Shabab - Stream 1
@@ -119,6 +119,15 @@ https://daffodil.shadow-ran.online/beines.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/nba.m3u8
 
+#EXTINF:-1 tvg-name="Philadelphia 76ers vs Charlotte Hornets - Stream 2" group-title="NBA - Philadelphia 76ers vs Charlotte Hornets",Philadelphia 76ers vs Charlotte Hornets - Stream 2
+#EXTGRP:NBA - Philadelphia 76ers vs Charlotte Hornets
+#EXTDESC:Philadelphia 76ers vs Charlotte Hornets
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/nbaalt.m3u8
+
 #EXTINF:-1 tvg-name="Philadelphia 76ers vs Charlotte Hornets - nba.m3u8" group-title="NBA - Philadelphia 76ers vs Charlotte Hornets",Philadelphia 76ers vs Charlotte Hornets - nba.m3u8
 #EXTGRP:NBA - Philadelphia 76ers vs Charlotte Hornets
 #EXTDESC:Philadelphia 76ers vs Charlotte Hornets
@@ -171,7 +180,7 @@ https://daffodil.shadow-ran.online/nba2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnba-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-3","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/nba3.m3u8
+https://admin2.shadow-ran.online/nba3.m3u8
 
 #EXTINF:-1 tvg-name="Sacramento Kings vs Orlando Magic - nba3.m3u8" group-title="NBA - Sacramento Kings vs Orlando Magic",Sacramento Kings vs Orlando Magic - nba3.m3u8
 #EXTGRP:NBA - Sacramento Kings vs Orlando Magic
@@ -263,15 +272,6 @@ https://daffodil.shadow-ran.online/nba7.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-8","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/nba8.m3u8
 
-#EXTINF:-1 tvg-name="Milwaukee Bucks vs San Antonio Spurs - Stream 2" group-title="NBA - Milwaukee Bucks vs San Antonio Spurs",Milwaukee Bucks vs San Antonio Spurs - Stream 2
-#EXTGRP:NBA - Milwaukee Bucks vs San Antonio Spurs
-#EXTDESC:Milwaukee Bucks vs San Antonio Spurs
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnba-streams-8&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.info/nba-streams-8","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nba8alt.m3u8
-
 #EXTINF:-1 tvg-name="Milwaukee Bucks vs San Antonio Spurs - nba8.m3u8" group-title="NBA - Milwaukee Bucks vs San Antonio Spurs",Milwaukee Bucks vs San Antonio Spurs - nba8.m3u8
 #EXTGRP:NBA - Milwaukee Bucks vs San Antonio Spurs
 #EXTDESC:Milwaukee Bucks vs San Antonio Spurs
@@ -306,16 +306,25 @@ https://daffodil.shadow-ran.online/nba9.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://temp2.shadow-ran.online/nfl.m3u8
+https://admin2.shadow-ran.online/abbiecadabri.m3u8
 
-#EXTINF:-1 tvg-name="New England Patriots vs Kansas City Chiefs - nfl.m3u8" group-title="NFL - New England Patriots vs Kansas City Chiefs",New England Patriots vs Kansas City Chiefs - nfl.m3u8
+#EXTINF:-1 tvg-name="New England Patriots vs Kansas City Chiefs - Stream 3" group-title="NFL - New England Patriots vs Kansas City Chiefs",New England Patriots vs Kansas City Chiefs - Stream 3
 #EXTGRP:NFL - New England Patriots vs Kansas City Chiefs
 #EXTDESC:New England Patriots vs Kansas City Chiefs
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nfl.m3u8
+https://admin2.shadow-ran.online/now.m3u8
+
+#EXTINF:-1 tvg-name="New England Patriots vs Kansas City Chiefs - abbiecadabri.m3u8" group-title="NFL - New England Patriots vs Kansas City Chiefs",New England Patriots vs Kansas City Chiefs - abbiecadabri.m3u8
+#EXTGRP:NFL - New England Patriots vs Kansas City Chiefs
+#EXTDESC:New England Patriots vs Kansas City Chiefs
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.info%2Fnfl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.info/nfl-streams-1","Origin":"https://roxiestreams.info","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/abbiecadabri.m3u8
 
 #EXTINF:-1 tvg-name="Western Michigan vs Texas State - Stream 1" group-title="NFL - Western Michigan vs Texas State",Western Michigan vs Texas State - Stream 1
 #EXTGRP:NFL - Western Michigan vs Texas State
